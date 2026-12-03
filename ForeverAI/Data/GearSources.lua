@@ -55,6 +55,7 @@ m5|Rough Leather Gloves|vw|s||||V^3953^176^^s~m^3532^Pyrewood Leatherworker^65.8
 m6|Rough Leather Pants|vw|s||||V^3953^354^^s~m^3532^Pyrewood Leatherworker^65.32^k
 m7|Rough Leather Vest|vw|s||||V^3953^355^^s~m^3532^Pyrewood Leatherworker^65.82^k
 mh|Bloodrazor|w|s||||m^7034^Firegut Ogre Mage^0^s
+mi|Hammer of the Northern Wind|w|s||||m^9416^Scarshield Worg^0^s
 mj|Axe of the Deep Woods|w|||||w^0^0^k
 mo|Small Hand Blade|w|s||||m^36^Harvest Golem^0^s
 ms|Slicer Blade|w|s||||m^115^Harvest Reaper^0^s
@@ -563,7 +564,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 268|Death Speaker Scepter|d|s||||d^47^Death Speaker Jargba^40.91^0^s
 269|Soft Leather Tunic|q|s|a|||q^314^Protecting the Herd^7^a^s
 26a|Stretched Leather Trousers|q|s|h|||q^452^Pyrewood Ambush^12^h^s^1421^46.5^74.3^k
-26b|Cross Dagger|dwx|sr||||d^90^^0^0^s~m^1051^Dark Iron Dwarf^0^s
+26b|Cross Dagger|dwx|sr||||d^90^^0^0^s~m^604^Plague Spreader^0^s
 26d|Mo'grosh Masher|Rw|s||||m^1179^Mo'grosh Enforcer^0^s~R^14267^Emogg the Crusher^0^s
 26e|Mo'grosh Toothpick|w|s||||m^1178^Mo'grosh Ogre^0^s
 26f|Mo'grosh Can Opener|w|s||||m^1180^Mo'grosh Brute^0^s
@@ -1199,7 +1200,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 3nl|Imperial Leather Spaulders|wx|s||||m^5856^Glassweb Spider^0^s~m^7405^Deadly Cleft Scorpid^0^s
 3nm|Imperial Leather Belt|wx|s||||m^92^Rock Elemental^0^s~m^2571^Boulderfist Lord^0^s
 3np|Stromgarde Cavalry Leggings|q|s|a|||q^682^Stromgarde Badges^32^a^s^1417^45.8^47.5^k
-3nr|Pulsating Crystalline Shard|q|s||||q^656^Summoning the Princess^45^^s^1418^51.3^76.8^k
+3nr|Pulsating Crystalline Shard|q|s||||q^656^Summoning the Princess^45^^s^1418^51.3^76.7^k
 3ns|Arcane Runed Bracers|q|s|a|||q^684^Wanted!  Marez Cowl^34^a^s
 3nt|War Rider Bracers|q|s|a|||q^685^Wanted!  Otto and Falconcrest^35^a^s
 3nu|Doomsayer's Robe|Q|s||||q^709^Solution to Doom^35^^s^1418^51.2^76.7^k
@@ -1619,7 +1620,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 4yd|Glyphed Belt|dwx|s||||d^189^^0^0^s~m^761^Lost One Seer^0^s
 4ye|Glyphed Helm|dwx|s||||d^70^^0^0^s~m^667^Skullsplitter Warrior^0^s
 4yf|Blackforge Greaves|wx|s||||m^5844^Dark Iron Slaver^0^s~m^256795^Twilight Fanatic^0^s
-4yg|Blackforge Cape|wx|s||||m^258042^NPC 258042^0^s~m^2745^Ambassador Infernus^0^s
+4yg|Blackforge Cape|wx|s||||m^258042^NPC 258042^0^s~m^2287^Crushridge Warmonger^0^s
 4yh|Blackforge Girdle|wx|s||||m^4854^Grimlok^0^s~m^258687^NPC 258687^0^s
 4yi|Blackforge Bracers|wx|s||||m^2893^Stonevault Bonesnapper^0^s
 4yj|Mistscape Robe|wx|s||||m^2929^Savage Owlbeast^0^s~m^4467^Vilebranch Soothsayer^0^s
@@ -1658,7 +1659,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 50u|Infantry Gauntlets|w|s||||m^95^Defias Smuggler^0^s~m^117^Riverpaw Gnoll^0^s
 50v|Journeyman's Robe|w|s||||m^95^Defias Smuggler^0^s~m^117^Riverpaw Gnoll^0^s
 50x|Disciple's Sash|Rw|s||||m^834^Coyote^0^s~m^117^Riverpaw Gnoll^0^s
-50y|Disciple's Cloak|w|s||||m^95^Defias Smuggler^0^s~m^478^Riverpaw Outrunner^0^s
+50y|Disciple's Cloak|w|s||||m^95^Defias Smuggler^0^s~m^474^Defias Rogue Wizard^0^s
 50z|Disciple's Gloves|w|s||||m^95^Defias Smuggler^0^s~m^199^Young Fleshripper^0^s
 511|Pioneer Belt|Rw|s||||m^95^Defias Smuggler^0^s~m^480^Rusty Harvest Golem^0^s
 512|Pioneer Boots|w|s||||m^117^Riverpaw Gnoll^0^s~m^95^Defias Smuggler^0^s
@@ -1957,7 +1958,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 5qj|Twilight Mantle|Rdwx|sr||||d^189^^0^0^s~m^259267^Plains Coyote^0^s
 5qn|Sentinel Breastplate|Rwx|sr||||m^687^Jungle Stalker^0^s~m^709^Mosh'Ogg Warmonger^0^s
 5qv|Sentinel Bracers|Rdwx|sr||||d^189^^0^0^s~d^70^^0^0^s
-5r3|Knight's Legguards|Rwx|sr||||m^92^Rock Elemental^0^s~m^2591^Syndicate Magus^0^s
+5r3|Knight's Legguards|Rwx|sr||||m^92^Rock Elemental^0^s~m^2545^"Pretty Boy" Duncan^0^s
 5r6|Knight's Boots|Rdwx|sr||||d^70^^0^0^s~d^129^^0^0^s
 5rb|Sentinel Buckler|dwx|sr||||d^189^^0^0^s~m^4290^Scarlet Guardsman^0^s
 5rd|Knight's Crest|wx|sr||||m^263196^NPC 263196^0^s~m^2253^Crushridge Brute^0^s
@@ -2125,7 +2126,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 6ak|Jouster's Wristguards|wx|s||||m^696^Skullsplitter Axe Thrower^0^s~m^2287^Crushridge Warmonger^0^s
 6al|Jouster's Chestplate|wx|s||||m^258042^NPC 258042^0^s~m^2729^Elder Crag Coyote^0^s
 6am|Jouster's Gauntlets|wx|s||||m^258687^NPC 258687^0^s~m^667^Skullsplitter Warrior^0^s
-6ao|Jouster's Greaves|wx|s||||m^709^Mosh'Ogg Warmonger^0^s~m^254560^Twilight Shadowmancer^0^s
+6ao|Jouster's Greaves|wx|s||||m^667^Skullsplitter Warrior^0^s~m^709^Mosh'Ogg Warmonger^0^s
 6ap|Jouster's Visor|wx|s||||m^262169^Twilight Ritualist^0^s~m^2287^Crushridge Warmonger^0^s
 6ar|Jouster's Pauldrons|wx|s||||m^256801^Murloc Warrior^0^s~m^258042^NPC 258042^0^s
 6b2|Comfortable Leather Hat|c|||||c^Leatherworking^175^10490^f
@@ -2155,7 +2156,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 6br|Battlefield Destroyer|dwx|sr||||d^209^^0^0^s~m^5649^Sandfury Blood Drinker^0^s
 6bs|Big Voodoo Robe|c|s||||c^Leatherworking^190^10520^f
 6bt|Big Voodoo Mask|c|s||||c^Leatherworking^195^10531^f
-6bu|Big Voodoo Pants|c|||||c^Leatherworking^215^10560^f
+6bu|Big Voodoo Pants|c|s||||c^Leatherworking^215^10560^f
 6bv|Tough Scorpid Breastplate|c|s||||c^Leatherworking^195^10525^f
 6bw|Tough Scorpid Gloves|c|s||||c^Leatherworking^200^10542^f
 6bx|Tough Scorpid Bracers|c|s||||c^Leatherworking^195^10533^f
@@ -2456,7 +2457,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 7jz|Ivycloth Tunic|Rdwx|sr||||d^2959^^0^0^s~m^7603^Leprous Assistant^0^s
 7k0|Ivycloth Boots|Rdwx|sr||||d^34^Bazil Thredd^8^0^s~d^33^Fenrus the Devourer^3.12^0^s
 7k1|Ivycloth Bracelets|Rdwx|sr||||d^34^^0^0^s~m^1715^Defias Insurgent^0^s
-7k3|Ivycloth Gloves|Rdwx|sr||||d^90^^0^0^s~m^2269^Hillsbrad Miner^0^s
+7k3|Ivycloth Gloves|Rdwx|sr||||d^90^^0^0^s~m^1708^Defias Inmate^0^s
 7k4|Ivycloth Mantle|Rdwx|sr||||d^33^^0^0^s~m^531^Skeletal Fiend^0^s
 7k5|Ivycloth Pants|Rdwx|sr||||d^90^Crowd Pummeler 9-60^10.53^0^s~m^2344^Dun Garok Mountaineer^0^s
 7k7|Ivycloth Sash|Rdwx|sr||||d^2959^Arcane Anomaly^6.67^0^s~d^90^^0^0^s
@@ -2505,7 +2506,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 7mm|Huntsman's Bands|Rwx|sr||||m^4295^Scarlet Myrmidon^0^s~m^256952^Twilight Raider^0^s
 7mr|Huntsman's Belt|Rwx|sr||||m^2729^Elder Crag Coyote^0^s~m^4298^Scarlet Defender^0^s
 7mz|Jazeraint Shield|wx|sr||||m^258104^NPC 258104^0^s~m^696^Skullsplitter Axe Thrower^0^s
-7ni|Brigade Defender|wx|sr||||m^4849^Shadowforge Archaeologist^0^s~m^4853^Stonevault Geomancer^0^s
+7ni|Brigade Defender|wx|sr||||m^4505^Bloodsail Deckhand^0^s~m^4849^Shadowforge Archaeologist^0^s
 7nl|Tracker's Headband|Rwx|sr||||m^8311^Slime Maggot^0^s~R^263141^Scaldaron^0^s
 7nz|Embossed Plate Shield|wx|sr||||m^4506^Bloodsail Swabby^0^s~m^5853^Tempered War Golem^0^s
 7o5|Abjurer's Mantle|Rwx|sr||||m^2655^Green Sludge^0^s~R^8207^Greater Firebird^0^s
@@ -2515,7 +2516,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 7oy|Embossed Plate Leggings|wx|sr||||m^1907^Naga Explorer^0^s~m^4855^Stonevault Brawler^0^s
 7oz|Embossed Plate Pauldrons|wx|sr||||m^675^Venture Co. Foreman^0^s~m^260996^Twilight Subjugator^0^s
 7p0|Embossed Plate Bracers|Rwx|sr||||m^667^Skullsplitter Warrior^0^s~m^769^Deathstrike Tarantula^0^s
-7p1|Embossed Plate Boots|Rwx|sr||||m^1563^Bloodsail Swashbuckler^0^s~R^14234^Hayoc^0^s
+7p1|Embossed Plate Boots|Rwx|sr||||m^1561^Bloodsail Raider^0^s~m^1563^Bloodsail Swashbuckler^0^s
 7p2|Overlord's Shield|dwx|sr||||d^230^^0^0^s~m^2648^Vilebranch Aman'zasi Guard^0^s
 7pq|Black Mageweave Vest|c|s||||c^Tailoring^185^12048^f
 7pr|Black Mageweave Leggings|c|s||||c^Tailoring^185^12049^f
@@ -2532,7 +2533,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 7qd|Dreamweave Vest|c|s||||c^Tailoring^205^12070^f
 7qf|Shadoweave Gloves|c|||||c^Tailoring^205^12071^f
 7qg|Black Mageweave Headband|c|s||||c^Tailoring^205^12072^f
-7qh|Shadoweave Mask|c|||||c^Tailoring^200^12086^f
+7qh|Shadoweave Mask|c|s||||c^Tailoring^200^12086^f
 7qi|Black Mageweave Boots|cx|s||||c^Tailoring^205^12073^f
 7qj|Black Mageweave Shoulders|c|s||||c^Tailoring^205^12074^f
 7qk|Shadoweave Shoulders|c|||||c^Tailoring^210^12076^f
@@ -2587,6 +2588,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 7vk|Overlord's Legplates|dwx|sr||||m^8890^Anvilrage Warden^0^s~m^2648^Vilebranch Aman'zasi Guard^0^s
 7vl|Overlord's Spaulders|dwx|sr||||m^2648^Vilebranch Aman'zasi Guard^0^s~m^5846^Dark Iron Taskmaster^0^s
 7wf|Heavy Lamellar Vambraces|dwx|sr||||m^5259^Atal'ai Witch Doctor^0^s~m^5271^Atal'ai Deathwalker^0^s
+7wg|Heavy Lamellar Chestpiece|dwx|sr||||m^9199^Spirestone Enforcer^0^s~d^230^Plugger Spazzring^0.2^0^k
 7wh|Heavy Lamellar Helm|dwx|sr||||m^2648^Vilebranch Aman'zasi Guard^0^s~d^349^Princess Theradras^0.19^0^k
 7wi|Heavy Lamellar Gauntlets|Rdwx|sr||||m^5259^Atal'ai Witch Doctor^0^s~R^8217^Mith'rethis the Enchanter^0^s
 7wk|Heavy Lamellar Leggings|Rdwx|sr||||m^9267^Smolderthorn Axe Thrower^0^s~R^10078^Terrorspark^0^s
@@ -2642,7 +2644,7 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 802|Imbued Plate Girdle|dwx|s||||m^1787^Skeletal Executioner^0^s~m^9201^Spirestone Ogre Magus^0^s
 803|Imbued Plate Greaves|dwx|s||||d^230^^0^0^s~m^8920^Weapon Technician^0^s
 804|Imbued Plate Helmet|dwx|s||||m^9583^Bloodaxe Veteran^0^s~m^10489^Risen Guard^0^s
-805|Imbued Plate Leggings|dwx|s||||m^10371^Rage Talon Captain^0^s~d^289^Jandice Barov^0.47^0^k
+805|Imbued Plate Leggings|dwx|s||||m^10371^Rage Talon Captain^0^s~m^10400^Thuzadin Necromancer^0^s
 806|Imbued Plate Pauldrons|dwx|s||||m^9819^Blackhand Veteran^0^s~d^289^Darkmaster Gandling^0.04^0^k
 807|Imbued Plate Vambraces|dwx|s||||m^9583^Bloodaxe Veteran^0^s~d^230^Plugger Spazzring^0.2^0^k
 80g|Hyperion Armor|rwx|r||||d^249^Onyxia^0.83^1^k
@@ -2912,9 +2914,9 @@ zw|Butcher's Cleaver|d|s||||d^33^Razorclaw the Butcher^42.42^0^s
 95m|Nagmara's Whipping Belt|Q|s||||q^4201^The Love Potion^50^^s
 95n|Maddening Gauntlets|q|s|a|||q^3825^Ogre Head On A Stick = Party^48^a^s^1428^84.6^68.6^k
 95p|Sha'ni's Ring|q||h|10739||q^3822^Krom'Grul^48^h^s^1428^80^45.3^k
-95q|Oblivion Orb|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.8^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
-95r|Snarkshaw Spaulders|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.8^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
-95s|Eschewal Greaves|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.8^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
+95q|Oblivion Orb|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.7^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
+95r|Snarkshaw Spaulders|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.7^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
+95s|Eschewal Greaves|q|s||||q^4510^Calm Before the Storm^50^a^s^1457^42^85.7^k~q^4511^Calm Before the Storm^50^h^s^1454^56.5^46.3^k
 95u|Clouddrift Mantle|q||a|||q^4261^Ancient Spirit^51^a^k^1448^49.6^29.6^k
 95w|Plainstalker Tunic|q|s||||q^4292^The Bait for Lar'korwi^51^^s^1449^71.6^76^k
 962|Outrider Leggings|q|s||||q^4292^The Bait for Lar'korwi^51^^s^1449^71.6^76^k
@@ -3171,7 +3173,7 @@ a2d|Viscous Hammer|wx|s||||m^7872^Death's Head Cultist^0^s
 a2e|Blanchard's Stout|rw|||||d^249^Onyxia^2.52^1^k~m^15816^Qiraji Major He'al-ie^4^k
 a2f|Twig of the World Tree|rw|s||||m^10423^Crimson Priest^0^s~m^10083^Rage Talon Flamescale^0^s
 a2g|Looming Gavel|wx|s||||m^1051^Dark Iron Dwarf^0^s
-a2h|Deanship Claymore|w|s||||w^0^0^k
+a2h|Deanship Claymore|w|s||||m^2376^Torn Fin Oracle^0^s
 a2k|Warmonger|wx|s||||x^5758^Mithril Lockbox^k~w^0^0^k
 a2l|Doombringer|rwx|s||||m^9583^Bloodaxe Veteran^0^s~d^249^Onyxia^2.52^1^k
 a2n|Bonechewer|wx|s||||m^5858^Searing Lava Spider^0^s~m^8889^Anvilrage Overseer^0^s
@@ -3204,7 +3206,7 @@ a3h|Horizon Choker|rwx|||||d^249^Onyxia^2.52^1^k~m^15740^Colossus of Zora^10^k
 a3j|River Pride Choker|wx|s||||m^701^Bloodscalp Mystic^0^s~m^2618^Hammerfall Peon^0^s
 a3k|Gazlowe's Charm|wx|s||||x^4637^Steel Lockbox^k~w^0^0^k
 a3l|Skibi's Pendant|wx|||||x^4638^Reinforced Steel Lockbox^k~w^0^0^k
-a3n|Medallion of Grand Marshal Morris|rw|||||d^249^Onyxia^2.52^1^k~m^15740^Colossus of Zora^10^k
+a3n|Medallion of Grand Marshal Morris|rw|s||||m^9258^Scarshield Raider^0^s~d^249^Onyxia^2.52^1^k
 a3p|Blush Ember Ring|wx|U||||x^4636^Strong Iron Lockbox^k~x^6827^Box of Supplies^k
 a3q|The Queen's Jewel|w|sU||||m^681^Young Stranglethorn Tiger^0^s~m^683^Young Panther^0^s
 a3r|Assault Band|wx|sU||||m^4331^Firemane Ash Tail^0^s~m^258102^NPC 258102^0^s
@@ -3223,9 +3225,9 @@ a44|Tigerstrike Mantle|w|||||w^0^0^k
 a45|Blackflame Cape|wx|s||||m^2505^Saltwater Snapjaw^0^s~m^5854^Heavy War Golem^0^s
 a46|Wolffear Harness|wx|s||||m^701^Bloodscalp Mystic^0^s~m^877^Saltscale Forager^0^s
 a47|Sandals of the Insurgent|rwx|||||d^249^Onyxia^2.52^1^k~m^15740^Colossus of Zora^10^k
-a48|Winged Helm|Rwx|s||||R^8281^Scald^0^s
+a48|Winged Helm|Rwx|s||||m^1783^Skeletal Flayer^0^s~R^8281^Scald^0^s
 a49|Feathermoon Headdress|rwx|||||d^249^Onyxia^2.52^1^k~m^11447^Mushgog^5.19^k
-a4a|Troll's Bane Leggings|wx|s||||m^269134^NPC 269134^0^s
+a4a|Troll's Bane Leggings|wx|s||||m^6224^Leprous Machinesmith^0^s~m^269134^NPC 269134^0^s
 a4b|Sheepshear Mantle|wx|s||||m^4467^Vilebranch Soothsayer^0^s~m^5361^Wave Strider^0^s
 a4c|Spaulders of the Unseen|rwx|||||d^249^Onyxia^2.52^1^k~m^15740^Colossus of Zora^10^k
 a4d|Ogron's Sash|wx|s||||m^12217^Corruptor^0^s
@@ -3327,7 +3329,7 @@ abx|The Postmaster's Trousers|d|||||d^329^Postmaster Malown^19.4^0^k
 aby|The Postmaster's Band|d|||||d^329^Postmaster Malown^3^0^k
 abz|The Postmaster's Treads|d|||||d^329^Postmaster Malown^19.4^0^k
 ac0|The Postmaster's Seal|d|||||d^329^Postmaster Malown^19.4^0^k
-ac2|Skul's Cold Embrace|d|||||d^329^Skul^33.33^0^k
+ac2|Skul's Cold Embrace|d|s||||d^329^Skul^33.33^0^k
 ac3|Skul's Fingerbone Claws|d|s||||d^329^Skul^33.33^0^k
 ac4|Skul's Ghastly Touch|d|||||d^329^Skul^33.33^0^k
 ac5|Stoneskin Gargoyle Cape|d|s||||d^329^Stonespine^0^0^s
@@ -3402,7 +3404,7 @@ avq|Native Handwraps|dw|s||||d^389^^0^0^s~m^3246^Fleeting Plainstrider^0^s
 avs|Brightcloth Pants|c|||||c^Tailoring^245^18439^f
 avu|Felcloth Robe|c|||||c^Tailoring^260^18451^f
 avv|Felcloth Pants|c|||||c^Tailoring^230^18419^f
-avw|Felcloth Boots|c|||||c^Tailoring^240^18437^f
+avw|Felcloth Boots|c|s||||c^Tailoring^240^18437^f
 avy|Native Sandals|dw|s||||d^389^^0^0^s~m^2164^Rabid Thistle Bear^0^s
 avz|Felcloth Hood|c|||||c^Tailoring^245^18442^f
 aw0|Felcloth Shoulders|c|||||c^Tailoring^265^18453^f
@@ -3416,11 +3418,11 @@ awa|Ritual Bands|dw|sr||||d^43^^0^0^s~m^3637^Deviate Guardian^0^s
 awc|Ritual Gloves|dw|sr||||d^43^Verdan the Everliving^5.41^0^s~m^3840^Druid of the Fang^0^s
 awd|Ritual Leggings|Rdw|sr||||d^43^Kresh^5.56^0^s~m^3809^Ashenvale Bear^0^s
 awe|Ritual Amice|dw|s||||d^48^^0^0^s~m^4798^Fallenroot Shadowstalker^0^s
-awi|Wizardweave Turban|c|||||c^Tailoring^260^18450^f
+awi|Wizardweave Turban|c|s||||c^Tailoring^260^18450^f
 awj|Ritual Belt|dw|sr||||d^43^^0^0^s~m^3840^Druid of the Fang^0^s
 awk|Wizardweave Leggings|c|||||c^Tailoring^230^18421^f
 awm|Cloak of Fire|c|||||c^Tailoring^235^18422^f
-awo|Robe of Winter Night|c|||||c^Tailoring^245^18436^f
+awo|Robe of Winter Night|c|s||||c^Tailoring^245^18436^f
 awp|Mooncloth Leggings|c|||||c^Tailoring^245^18440^f
 awr|Mooncloth Shoulders|c|||||c^Tailoring^275^18448^f
 awt|Ghostweave Vest|c|||||c^Tailoring^225^18416^f
@@ -3593,7 +3595,7 @@ b9w|Bloodmail Legguards|d|||||d^289^Lord Alexei Barov^3.7^0^k~d^289^Instructor M
 b9y|Bloodmail Belt|d|s||||d^289^Instructor Malicia^0^0^s~d^289^Lord Alexei Barov^0^0^s
 b9z|Bloodmail Gauntlets|d|s||||d^289^Doctor Theolen Krastinov^0^0^s~d^289^Lord Alexei Barov^0^0^s
 ba0|Bloodmail Boots|d|s||||d^289^Lord Alexei Barov^0^0^s~d^289^Instructor Malicia^1.11^0^k
-ba4|Deathbone Girdle|d|||||d^289^Lord Alexei Barov^3.7^0^k~d^289^Instructor Malicia^1.11^0^k
+ba4|Deathbone Girdle|d|s||||d^289^Lord Alexei Barov^3.7^0^k~d^289^Instructor Malicia^1.11^0^k
 ba5|Deathbone Sabatons|d|s||||d^289^Doctor Theolen Krastinov^0^0^s~d^289^Lord Alexei Barov^0^0^s
 ba6|Deathbone Gauntlets|d|s||||d^289^Lady Illucia Barov^0^0^s~d^289^Lord Alexei Barov^3.7^0^k
 ba7|Deathbone Legguards|d|s||||d^289^Doctor Theolen Krastinov^0^0^s~d^289^Lord Alexei Barov^3.7^0^k
@@ -3711,7 +3713,7 @@ bfx|Symbolic Legplates|w|s||||m^4323^Searing Hatchling^0^s~m^4324^Searing Whelp^
 bfy|Symbolic Pauldrons|w|s||||m^254284^Outcast Marauder^0^s
 bfz|Symbolic Crown|w|s||||m^4324^Searing Whelp^0^s~m^12216^Poison Sprite^0^s
 bg2|Tyrant's Armguards|w|s||||m^11778^Shadowshard Smasher^0^s
-bg3|Tyrant's Chestpiece|w|s||||m^5431^Surf Glider^0^s~m^7268^Sandfury Guardian^0^s
+bg3|Tyrant's Chestpiece|w|s||||m^5431^Surf Glider^0^s~m^7105^Jadefire Satyr^0^s
 bg7|Tyrant's Greaves|dw|s||||d^209^^0^0^s~m^5650^Sandfury Witch Doctor^0^s
 bg8|Tyrant's Legplates|w|s||||m^13323^Subterranean Diemetradon^0^s
 bg9|Tyrant's Epaulets|dw|s||||d^209^Nekrum Gutchewer^10^0^s~m^7269^Scarab^0^s
@@ -4059,7 +4061,7 @@ c6f|Beasthunter Dagger|q|s|h|||q^5056^Shy-Rotam^55^h^s^1452^61.9^38.4^k
 c6g|Crystal Breeze Mantle|q|s||||q^5121^High Chief Winterfall^54^^s^1452^31.3^45.2^k
 c6i|Fernpulse Jerkin|q|s||||q^5121^High Chief Winterfall^54^^s^1452^31.3^45.2^k
 c6j|Willow Band Hauberk|q|s||||q^5121^High Chief Winterfall^54^^s^1452^31.3^45.2^k
-c6l|Deep River Cloak|q|s||||q^4842^Strange Sources^51^^s^1452^31.3^45.2^k
+c6l|Deep River Cloak|q|s||||q^4842^Strange Sources^51^^s^1452^31.2^45.2^k
 c6n|Turquoise Sash|q||a|||q^5253^The Crystal of Zin-Malor^53^a^k^1452^52^30.4^k
 c6o|Plow Wood Spaulders|q||a|||q^5253^The Crystal of Zin-Malor^53^a^k^1452^52^30.4^k
 c6r|Emerald Mist Gauntlets|q||a|||q^5253^The Crystal of Zin-Malor^53^a^k^1452^52^30.4^k
@@ -4606,7 +4608,7 @@ e4e|Band of Vigor|d|s||||d^429^Lethtendris^0^0^s
 e4f|Nimble Buckler|w|s||||m^14354^Pusillin^0^s
 e4g|Greenroot Mail|w|s||||m^14354^Pusillin^0^s
 e4h|Breakwater Legguards|d|||||d^429^Hydrospawn^25^0^k
-e4i|Gloves of Shadowy Mist|d|||||d^429^Zevrim Thornhoof^20^0^k
+e4i|Gloves of Shadowy Mist|d|s||||d^429^Zevrim Thornhoof^20^0^k
 e4j|Riptide Shoes|d|s||||d^429^Hydrospawn^0^0^s
 e4l|Gloves of Restoration|d|s||||d^429^Alzzin the Wildshaper^0^0^s
 e4m|Fiendish Machete|d|s||||d^429^Alzzin the Wildshaper^0^0^s
@@ -4736,7 +4738,7 @@ e9t|Sublime Wristguards|d|s||||d^429^Guard Mol'dar^0^0^s~d^429^Guard Slip'kik^7.
 e9u|Hedgecutter|d|||||d^429^Guard Mol'dar^7.69^0^k~d^429^Guard Slip'kik^7.69^0^k
 e9v|Barrier Shield|w|||||o^Gordok Tribute^20^k
 e9w|Tarnished Elven Ring|w|||||o^Gordok Tribute^33.33^k
-e9y|Monstrous Glaive|d|||||d^429^Captain Kromcrush^25^0^k
+e9y|Monstrous Glaive|d|s||||d^429^Captain Kromcrush^25^0^k
 e9z|Kromcrush's Chestplate|d|s||||d^429^Captain Kromcrush^0^0^s
 ea0|Girdle of Insight|c|||||c^Leatherworking^290^22921^f
 ea1|Mugger's Belt|d|s||||d^429^Captain Kromcrush^0^0^s
@@ -5239,7 +5241,6 @@ fxd|Southsea Mojo Boots|q|s||||q^8366^Southsea Shakedown^40^^s^1446^67^23.9^k
 fxe|Antiquated Nobleman's Tunic|q|s|h|||q^8273^Oran's Gratitude^42^h^s^1458^73.1^32.9^k
 fxf|Undercity Reservist's Cap|q|s|h|||q^8273^Oran's Gratitude^42^h^s^1458^73.1^32.9^k
 fxi|Sandstrider's Mark|q|s||||q^8283^Wanted - Deathclasp, Terror of the Sands^54^^s^1451^51.3^38.2^k
-fxj|Black Crystal Dagger|q|sU||||q^8283^Wanted - Deathclasp, Terror of the Sands^54^^s^1451^51.3^38.2^k
 fxk|Cold Forged Hammer|q|U||||q^8271^Hero of the Stormpike^55^a^k~q^8272^Hero of the Frostwolf^55^h^k^1416^63.8^60.5^k
 fxl|Sunprism Pendant|q|sU||||q^8321^Vyral the Vile^60^^s^1451^48.7^38^k
 fxm|Desert Wind Gauntlets|q|s||||q^8321^Vyral the Vile^60^^s^1451^48.7^38^k
@@ -5631,7 +5632,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 4v3m|Sorcerer's Gauntlets|u|||||
 4v3n|Sorcerer's Sandals|u|||||
 4v46|Virtuous Mitts|u|||||
-4v49|Virtuous Wraps|u|||||
+4v49|Virtuous Wraps|q|s||||q^84158^Quest 84158^55^^s^1454^35^38.3^k
 4v4a|Virtuous Cord|u|||||
 4v4b|Virtuous Epaulets|u|||||
 4v4c|Virtuous Leggings|u|||||
@@ -5833,7 +5834,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5dcf|Justicar's Waistguard|c|n||||c^Blacksmithing^250^1252324^f
 5dcg|Officer's Pauldrons|c|n||||c^Blacksmithing^210^1252325^f
 5dch|Sentinel's Pauldrons|c|n||||c^Blacksmithing^210^1252326^f
-5dci|Warder's Pauldrons|c|n||||c^Blacksmithing^210^1252327^f
+5dci|Warder's Pauldrons|c|sn||||c^Blacksmithing^210^1252327^f
 5dcj|Prefect's Pauldrons|c|n||||c^Blacksmithing^210^1252328^f
 5dck|Justicar's Pauldrons|c|n||||c^Blacksmithing^210^1252329^f
 5dcl|Officer's Wristguards|c|n||||c^Blacksmithing^225^1252330^f
@@ -6238,9 +6239,9 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5n8q|Sash of Sorrow|q|sn||||q^92834^Quest 92834^6^^s^2521^66.6^79.9^k
 5n8r|Cilice of Regret|q|sn||||q^92834^Quest 92834^6^^s^2521^66.6^79.9^k
 5n8s|Bow of Hours|q|sn||||q^92840^Catching Wind^6^^s^2521^66.6^79.9^k
-5n8t|Belt of Blades|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.4^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
-5n8u|Empyrean Shoes|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.4^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
-5n8v|Empyrean Greatsword|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.4^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
+5n8t|Belt of Blades|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.3^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
+5n8u|Empyrean Shoes|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.3^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
+5n8v|Empyrean Greatsword|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.3^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
 5n8w|Exterminator's Vest|q|sn||||q^92463^The Cirrusfly Queen^2^^s^2521^43.4^24.8^k
 5n8x|Gardening Pants|q|sn||||q^92463^The Cirrusfly Queen^2^^s^2521^43.4^24.8^k
 5n8y|Watcher's Mail Chest|q|sn||||q^92463^The Cirrusfly Queen^2^^s^2521^43.4^24.8^k
@@ -6348,14 +6349,14 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5seb|Blooded Pants|u|n||||
 5sec|Master Hunter's Wand|q|sn||||q^208^Big Game Hunter^38^^s^1434^35.7^10.8^k
 5sed|Master Hunter's Spellsword|q|sn||||q^208^Big Game Hunter^38^^s^1434^35.7^10.8^k
-5see|Oversized Ogre's Mittens|q|sn|h|||q^1166^Quest 1166^38^h^s^1445^36.3^31.5^k
-5sef|Thick Ogre's Belt|q|sn|h|||q^1166^Quest 1166^38^h^s^1445^36.3^31.5^k
+5see|Oversized Ogre's Mittens|q|sn|h|||q^1166^Overlord Mok'Morokk's Concern^38^h^s^1445^36.3^31.5^k
+5sef|Thick Ogre's Belt|q|sn|h|||q^1166^Overlord Mok'Morokk's Concern^38^h^s^1445^36.3^31.5^k
 5seg|Thane's Hammer|q|sn|a|||q^762^An Ambassador of Evil^39^a^s
 5seh|Ironforge Agent's Gloves|q|sn|a|||q^762^An Ambassador of Evil^39^a^s
 5sei|Beggar's Leggings|q|sn||||q^613^Cracking Maury's Foot^39^^s^1434^27.8^77.1^k
 5sej|Seadog's Battered Cuffs|q|sn||||q^613^Cracking Maury's Foot^39^^s^1434^27.8^77.1^k
-5sek|Blackwater Scimitar|q|sn||||q^608^The Bloodsail Buccaneers^40^^s^1434^27.2^77^k
-5sel|Blackwater Cap|q|sn||||q^608^The Bloodsail Buccaneers^40^^s^1434^27.2^77^k
+5sek|Blackwater Scimitar|q|sn||||q^608^The Bloodsail Buccaneers^40^^s^1434^27.1^77^k
+5sel|Blackwater Cap|q|sn||||q^608^The Bloodsail Buccaneers^40^^s^1434^27.1^77^k
 5sem|Black Whelp Boots|q|sn|h|||q^1172^Quest 1172^40^h^s^1445^37.1^33.1^k
 5sen|Medal of Valor|Q|sn|a|||q^1139^The Lost Tablets of Will^40^a^s^1455^77.2^9.9^k
 5seo|Rebel Breastplate|q|sn|a|||q^206^Quest 206^41^a^s^1434^37.9^3.6^k
@@ -7089,7 +7090,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5v5a|Half-Eaten Boots|dw|sn||||d^33^Fenrus the Devourer^28.12^0^s~m^4274^Fenrus the Devourer^0^s
 5v5b|Worgpelt Leggings|dw|sn||||d^33^Wolf Master Nandos^36.36^0^s~m^3927^Wolf Master Nandos^0^s
 5v5i|Crystal Thread Cloak|q|sn||||q^96260^Stronger than Steel^24^^s^1412^32.5^20.1^k
-5v9k|Thomas's Ring|q|sn|a|||q^96077^Belle's Ring^53^a^s^2482^15.5^52.1^k
+5v9k|Thomas's Ring|q|sn|a|||q^96077^Belle's Ring^54^a^s^2482^15.5^52.1^k
 5v9o|Executioner Mantle|dw|sn||||d^34^Targorr the Dread^26.67^0^s~m^1696^Targorr the Dread^0^s
 5v9p|Blackrock Harness|dw|sn||||d^34^Targorr the Dread^53.33^0^s~m^1696^Targorr the Dread^0^s
 5v9q|Dark Horde Band|dw|sn||||d^34^Targorr the Dread^20^0^s~m^1696^Targorr the Dread^0^s
@@ -7109,7 +7110,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5vaq|Treacherous Treads|dw|sn||||d^48^Lorgus Jett^0^0^s~m^12902^Lorgus Jett^0^s
 5var|Fallenroot Longbow|dw|sn||||d^48^Lorgus Jett^0^0^s~m^12902^Lorgus Jett^0^s
 5vau|Twilight Lord Girdle|dw|sn||||d^48^Twilight Lord Kelris^33.33^0^s~m^4832^Twilight Lord Kelris^0^s
-5vbn|Empyrean Treads|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.4^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
+5vbn|Empyrean Treads|q|sn||||q^93835^Quest 93835^7^^s^2521^65.2^50.3^k~q^92646^Confront Lorthuna^7^^s^2521^65.2^50.4^k
 5vbo|Broken Cultist Gloves|q|sn||||q^92640^Desperate Times^6^^s^2521^66.2^76.6^k
 5vbp|Windswept Shortbow|q|sn||||q^92528^Among the Faithful^5^^s^2521^46.9^56.2^k
 5vbr|Refined Shortbow|q|sn||||q^92470^Foul Matriarch^2^^s^2521^42.7^23.6^k
@@ -7422,8 +7423,8 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5whq|Shallow Bindings|u|n||||
 5wiy|Murkborn Girdle|u|n||||
 5wj1|Premier Silken Sash|u|n||||
-5wj2|Greaves of Mourning|q|sn||||q^92449^Quest 92449^53^^s^2482^15.6^54.8^k
-5wj3|Blunderflame Bone Bow|q|sn||||q^95027^Quest 95027^52^^s^2482^15.6^50.2^k
+5wj2|Greaves of Mourning|q|sn||||q^92449^Blight No More^53^^s^2482^15.6^54.7^k
+5wj3|Blunderflame Bone Bow|q|sn||||q^95027^Feathers in Flight^52^^s^2482^15.6^50.2^k
 5wj5|Cremation Longbow|q|sn||||q^92609^Feathers in Flight^52^^s^2482^13.9^54.8^k
 5wno|Venomspew Gloves|c|n||||c^Tailoring^285^1297120^f
 5wnp|Venomspew Cord|c|n||||c^Tailoring^290^1297121^f
@@ -7454,9 +7455,9 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5wqd|Copper Plated Pipe|q|sn||||q^92329^Quest 92329^55^^s^2482^60.2^61.4^k
 5wqk|Ghansurok Hide Tunic|q|sn||||q^93444^Quest 93444^55^^s^2482^68.6^44.2^k
 5wqn|Chimaera Wing Cape|q|sn||||q^93444^Quest 93444^55^^s^2482^68.6^44.2^k
-5wqr|Rocket Pilot Gloves|q|sn||||q^93383^Quest 93383^52^^s^2482^25.5^74.6^k
-5wqx|Rocketeer Leggings|q|sn||||q^93383^Quest 93383^52^^s^2482^25.5^74.6^k
-5wr5|Rusty Propeller Blade|q|sn||||q^93383^Quest 93383^52^^s^2482^25.5^74.6^k
+5wqr|Rocket Pilot Gloves|q|sn||||q^93383^Contents Under Pressure^52^^s^2482^25.5^74.6^k
+5wqx|Rocketeer Leggings|q|sn||||q^93383^Contents Under Pressure^52^^s^2482^25.5^74.6^k
+5wr5|Rusty Propeller Blade|q|sn||||q^93383^Contents Under Pressure^52^^s^2482^25.5^74.6^k
 5wrc|Horn of Ve'han|q|sn||||q^93848^Quest 93848^55^^s^2482^68.9^50.5^k
 5wrd|Hermit's Pauldron|q|sn||||q^93848^Quest 93848^55^^s^2482^68.9^50.5^k
 5wre|Jereman's Bauble|q|sn||||q^99670^Quest 99670^55^^s
@@ -7465,10 +7466,11 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5wrh|Ketharas' Linked Belt|q|sn||||q^93848^Quest 93848^55^^s^2482^68.9^50.5^k
 5wri|Demonbane Blade|q|sn||||q^91794^Flags of Our Forebears^54^^s^2482^13.7^53^k
 5wts|Wardcleaver|u|n||||
-5wtv|Wool-Stitched Waistband|q|sn||||q^96674^Quest 96674^51^^s^2482^15.8^52.9^k
+5wtv|Wool-Stitched Waistband|q|sn||||q^96674^Ewe Wandered Off^51^^s^2482^15.8^52.9^k
 5wtz|Highfeather Bangle|q|sn||||q^96252^Quest 96252^53^^s
-5wu0|Crowfeather Tunic|q|sn||||q^95316^Quest 95316^52^^s^2482^48.3^85.8^k
-5wu1|Bristlecone Cloak|q|sn||||q^95316^Quest 95316^52^^s^2482^48.3^85.8^k
+5wu0|Crowfeather Tunic|q|sn||||q^95316^The Experimental Method^52^^s^2482^48.3^85.8^k
+5wu1|Bristlecone Cloak|q|sn||||q^95316^The Experimental Method^52^^s^2482^48.3^85.8^k
+5wu4|Acolyte Blade|q|sn||||q^95318^Taste of Ash^54^^s
 5wu5|Felflick's Fire Flicker|q|sn||||q^96322^A Revenge Now Bitter^53^^s^2482^49.3^77.2^k
 5wu6|Dirtwalker Pendant|q|sn||||q^96322^A Revenge Now Bitter^53^^s^2482^49.3^77.2^k
 5wuw|Putridus Wall|dw|sn||||d^349^Lord Vyletongue^14.29^0^s~m^12236^Lord Vyletongue^0^s
@@ -7507,7 +7509,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5x7z|Polished Doomguard Edge|q|sn||||q^96983^Quest 96983^55^^s^2482^49.3^32.7^k
 5x80|Yashiro's Spirit Bead|q|sn||||q^96983^Quest 96983^55^^s^2482^49.3^32.7^k
 5x81|Thaelemaches' Talisman|q|sn||||q^97010^Quest 97010^54^^s^2482^63.3^25.9^k
-5x82|Claw of Shalla'kal|q|sn||||q^93615^Quest 93615^52^^s^2482^31.4^50.3^k
+5x82|Claw of Shalla'kal|q|sn||||q^93615^Kits and Cats^52^^s^2482^31.4^50.3^k
 5x83|Cured Staghide Leggings|q|sn||||q^93617^Quest 93617^54^^s^2482^28.6^43.1^k
 5x84|Blademaster Hakama|u|n||||
 5x85|Plaguecrusher Greaves|q|sn||||q^95026^Blight No More^53^^s^2482^13.9^54.7^k
@@ -7551,7 +7553,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 5xjb|Fingerbreaker Stamp|w|sn||||m^256236^NPC 256236^0^s
 5xjc|Zarla's Snack Pouch|w|sn||||m^255702^NPC 255702^0^s
 5xje|Defias Enforcer's Legguards|w|sn||||m^255702^NPC 255702^0^s
-5xjm|Sunderbark Vigil|q|sn||||q^92959^Quest 92959^51^^s^2482^53.6^84.3^k
+5xjm|Sunderbark Vigil|q|sn||||q^92959^The Dying Ancients^54^^s^2482^53.6^84.3^k
 5xn1|Brewmancer Nightcap|w|sn||||m^9499^Plugger Spazzring^0^s
 5xn3|Backroom Bulwark|dw|sn||||d^230^Phalanx^0^0^s~m^9502^Phalanx^0^s
 5xn8|Verek's Loyal Wraps|Rd|sn||||d^230^^0^0^s~R^9042^Verek^0^s
@@ -8353,7 +8355,7 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 65h2|Blackmaw Bindings|u|n||||
 65h3|Spearfisher's Waders|u|n||||
 65h4|Den Champion's Binding|u|n||||
-65h5|Furbolg Berserker's Boots|u|n||||
+65h5|Furbolg Berserker's Boots|w|sn||||m^280424^Blackmaw Headhunter^0^s
 65h6|Grove Subjugator's Blade|w|sn||||m^255347^Legashi Slayer^0^s
 65h7|Demon Worshipper's Necklace|u|n||||
 65h8|Satyr's Touch|w|sn||||m^247235^NPC 247235^0^s
@@ -8385,4 +8387,4 @@ iou|The Shadowfoot Stabber|w|s||||m^11453^Wildspawn Trickster^0^s~m^11492^Alzzin
 ns.gfVendor = {[225]="Gavin Gnarltree^1431^73.7^48.9",[228]="Avette Fellwood^1431^73.3^44.8",[1243]="Hegnar Rumbleshot^1426^40.8^65.1",[2482]="Zarena Cromwind^1434^28.4^75.4",[2483]="Jaquilina Dramet^1434^35.7^10.7",[2684]="Rizz Loosebolt^1416^47.4^35.3",[2840]="Kizz Bluntstrike^1434^28.3^75.2",[2845]="Fargon Mortalak^1434^29^75",[2849]="Qixdi Goodstitch^1434^28.2^77.5",[3096]="Captured Servant of Azora^1433^69.2^79.5",[3134]="Kzixx^1431^81.9^19.9",[3160]="Huklah^1411^40.6^67.9",[3161]="Rarc^1411^40.5^67.9",[3166]="Cutac^1411^53.1^41",[3167]="Wuark^1411^51.9^41.2",[3180]="Dark Iron Entrepreneur^1437^46.6^18.2",[3315]="Tor'phan^1454^62.6^50.4",[3316]="Handor^1454^62.8^44.8",[3359]="Kiro^1454^73.1^42.2",[3491]="Ironzar^1413^62.2^37.5",[3493]="Grazlix^1413^62.2^38.4",[3534]="Wallace the Blind^1421^43.8^84.5",[3536]="Kris Legace^1424^80.1^38.9",[3658]="Lizzarik^1413^61.8^38.3",[3683]="Kiknikle^1413^41.8^38.6",[3684]="Pizznukle^1413^41.8^38.6",[3952]="Aeolynn^1440^34.5^49.6",[3953]="Tandaan Lightmane^1440^34.6^49.8",[4085]="Nizzik^1442^62.8^40.2",[4086]="Veenix^1442^58.3^51.7",[4164]="Cylania^1457^59.1^45.8",[4187]="Harlon Thornguard^1439^37.1^41.3",[4232]="Glorandiir^1457^63.9^59.2",[4236]="Cyridan^1457^53^80.4",[4240]="Caynrus^1457^56.9^76.1",[5122]="Skolmin Goldfury^1455^71.7^66.1",[5156]="Maeva Snowbraid^1455^38.7^5.4",[7976]="Thalgus Thunderfist^1455^61.4^89.1",[8129]="Wrinkle Goodsteel^1446^50.8^27.6",[11555]="Gorn One Eye^1448^65.2^2.7",[11874]="Masat T'andr^1435^26.3^31.6",[12023]="Kharedon^1450^56.6^29.8",[12024]="Meliri^1450^51.3^42.3",[12029]="Narianna^1450^53.2^42.7",[12777]="Captain Dirgehammer^1453^75.9^67",[12792]="Lady Palanseer^1454^37.2^64.7",[12793]="Brave Stonehide^1454^36.6^65.9",[12799]="Sergeant Ba'sha^1454^41.5^68.6",[12805]="Officer Areyn^1453^76.8^65.9",[12957]="Blimo Gadgetspring^1447^45.3^90.8",[13217]="Thanthaldis Snowgleam^1416^39.5^81.7",[13219]="Jekyll Flandring^1416^62.7^59.3",[14581]="Sergeant Thunderhorn^1454^36.9^67.1",[14753]="Illiyana Moonblaze^1440^61.5^83.8",[14754]="Kelm Hargunth^1413^46.7^8.4",[14828]="Gelvas Grimegate^1429^41.5^69",[14846]="Lhara^1429^41.3^69.8",[15078]="Jang^1434^27.4^76.9",[15126]="Rutherford Twing^1417^73.4^29.9",[15127]="Samuel Hawke^1417^46^45.4",[28990]="Anthony Durain^1416^20.2^63.7",[32333]="NPC 32333^1416^16.2^70.6",[32334]="Nixi Fireclaw^1416^16.2^71.2",[227853]="Pix Xizzix^1434^28.5^75.8",[230319]="Deliana^1455^43.7^52.2",[251364]="Destin Thriceforged^2521^43.5^23.6",[251365]="Jolee Brightmeadows^2521^43.5^23.7",[251965]="Fevrath Skyhammer^2521^43.3^23.5",[251981]="Sheddle Glossgleam^1416^16.4^65.5",[251997]="Norvin Alderman^1416^15.9^65.5",[252000]="Brammold Deepmine^1416^15.9^68.7",[252019]="Abra Cadabra^1416^12.1^70.3",[255897]="Friz Frazzlespark^2548^77.2^52.9",[256507]="Belann Windwood^2521^62.9^77.4",[256629]="Dala Fairmaw^2482^21^78.4",[257422]="Railee Thriceforged^2521^58.9^75.4",[260566]="Fizzix Boomshot^2548^78.6^53.6",[263569]="Bryanna Embreeze^1413^63.4^58.7",[263570]="Creeg Bothunk^1413^65^34.6",[265574]="Winklespark^1413^62.5^37.6",[265575]="Gezzy Gunkgear^1434^28.3^74.9",[265576]="Rettrick^1446^51.7^28.7",[265577]="Zippie Fizzbolt^1452^61.4^38.6",[271465]="Falfaan Halfwind^2521^59.4^75.8",[271478]="Elaria Anvilwind^2521^59.6^76.1",[271480]="Taliaa Brightsky^2521^59.3^76.2",[271483]="Ergaan Eastwind^2521^59.7^76",[275598]="Valerie Langrom^1416^12.6^71.1",[275622]="Kerta the Bold^1416^14.8^70.8",[275625]="Bartram Haller^1416^14.8^71.2"}
 ns.gfExtra = {[6473]="s38:2,5:2",[10410]="s38:2,5:2",[10411]="s38:2,5:2",[10412]="s38:2,5:2",[10413]="s38:2,5:2",[11726]="s32:0.17,38:3.33",[11728]="s32:0.17,38:3.33",[11729]="s32:0.17,38:3.33",[11730]="s32:0.17,38:3.33",[11731]="s32:0.17,38:3.33",[12939]="s38:25",[12940]="s38:25",[13209]="p38:78:mr",[13255]="p31:30:r",[13388]="s31:0.2,45:4.6",[13389]="s31:0.2,45:4.6",[13390]="s31:0.2,45:4.6",[13391]="s31:0.2,45:4.6",[13392]="s31:0.2,45:4.6",[13965]="p32:14:mr",[13968]="p32:14:s",[14612]="s38:2",[14614]="s38:2",[14615]="s38:2",[14616]="s38:2",[14620]="s12:0.6",[14621]="s12:0.6",[14622]="s12:0.6",[14623]="s12:0.6",[14624]="s12:0.6",[14626]="s45:4.6",[14629]="s45:4.6",[14631]="s45:4.6",[14632]="s45:4.6",[14633]="s45:4.6",[14636]="s31:0.4,38:2",[14637]="s31:0.4,38:2",[14638]="s31:0.4,38:2",[14640]="s31:0.4,38:2",[14641]="s31:0.4,38:2",[15045]="s43:1",[15046]="s43:1",[15048]="s45:9.33",[15049]="s45:9.33",[15050]="s31:0.33",[15051]="s31:0.33",[15052]="s31:0.33",[15062]="s31:1",[15063]="s31:1",[15066]="s45:10",[15067]="s45:10",[17754]="p31:10:r",[18296]="p31:10:r",[18388]="p31:10:r",[18537]="p38:30:mr",[19120]="p38:14:mr",[20041]="s7:1.67",[20042]="s7:1.67",[20043]="s7:1.67",[20044]="s32:0.33,7:1.67",[20045]="s7:1.67",[20046]="s32:0.33,7:1.67",[20047]="s32:0.33,7:1.67",[20048]="s7:1.67",[20049]="s7:1.67",[20050]="s7:1.67",[20051]="s32:0.33,7:1.67",[20052]="s7:1.67",[20053]="s32:0.33,7:1.67",[20054]="s32:0.33,7:1.67",[20055]="s7:1.67",[20057]="s7:1.67",[20058]="s7:1.67",[20059]="s7:1.67",[20060]="s32:0.33,7:1.67",[20061]="s32:0.33,7:1.67",[20150]="s7:1.67",[20154]="s7:1.67",[20158]="s7:1.67",[20159]="s32:0.33,7:1.67",[20163]="s32:0.33,7:1.67",[20167]="s32:0.33,7:1.67",[20171]="s32:0.33,7:1.67",[20175]="s32:0.33,7:1.67",[20176]="s32:0.33,7:1.67",[20177]="s7:1.67",[20181]="s7:1.67",[20184]="s7:1.67",[20186]="s7:1.67",[20190]="s7:1.67",[20194]="s7:1.67",[20195]="s32:0.33,7:1.67",[20199]="s32:0.33,7:1.67",[20204]="s7:1.67",[20208]="s7:1.67",[20212]="s7:1.67",[20295]="s45:9.33",[20296]="s43:1",[22207]="p31:10:r",[22301]="s45:2.88,armor:25",[22302]="s45:2.88,armor:25",[22303]="s45:2.88,armor:25",[22304]="s45:2.88,armor:25",[22305]="s45:2.88,armor:25",[22306]="s45:2.88,armor:25",[22311]="s45:2.88,armor:25",[22313]="s45:2.88,armor:25",[22843]="s3:3.33,7:3.33",[22855]="s45:3.83,7:3.33",[22856]="s38:6.67,7:3.33",[22858]="s38:6.67,7:3.33",[22864]="s38:6.67,7:3.33",[22865]="s45:3.83,7:3.33",[22867]="s38:6.67,7:3.33",[22868]="s38:6.67,7:3.33",[22872]="s38:6.67,7:3.33",[22873]="s38:6.67,7:3.33",[22874]="s3:3.33,7:3.33",[22875]="s3:3.33,7:3.33",[22876]="s38:6.67,7:3.33",[22879]="s38:6.67,7:3.33",[22880]="s38:6.67,7:3.33",[22881]="s45:3.83,7:3.33",[22884]="s45:3.83,7:3.33",[22887]="s38:6.67,7:3.33",[23243]="s38:6.67,7:3.33",[23244]="s38:6.67,7:3.33",[23251]="s3:3.33,7:3.33",[23252]="s3:3.33,7:3.33",[23255]="s45:3.83,7:3.33",[23256]="s45:3.83,7:3.33",[23257]="s38:6.67,7:3.33",[23258]="s38:6.67,7:3.33",[23259]="s38:6.67,7:3.33",[23260]="s38:6.67,7:3.33",[23272]="s45:3.83,7:3.33",[23273]="s45:3.83,7:3.33",[23274]="s45:3.83,7:3.33",[23275]="s45:3.83,7:3.33",[23276]="s45:3.83,7:3.33",[23277]="s45:3.83,7:3.33",[23278]="s3:3.33,7:3.33",[23282]="s45:3.83,7:3.33",[23283]="s45:3.83,7:3.33",[23284]="s38:6.67,7:3.33",[23285]="s38:6.67,7:3.33",[23286]="s38:6.67,7:3.33",[23287]="s38:6.67,7:3.33",[23292]="s3:3.33,7:3.33",[23293]="s3:3.33,7:3.33",[23296]="s45:3.83,7:3.33",[23297]="s45:3.83,7:3.33",[23298]="s38:6.67,7:3.33",[23299]="s38:6.67,7:3.33",[23300]="s38:6.67,7:3.33",[23301]="s38:6.67,7:3.33",[23306]="s3:3.33,7:3.33",[23307]="s3:3.33,7:3.33",[23310]="s45:3.83,7:3.33",[23311]="s45:3.83,7:3.33",[23312]="s38:6.67,7:3.33",[23313]="s38:6.67,7:3.33",[23314]="s38:6.67,7:3.33",[23315]="s38:6.67,7:3.33",[220840]="s41:5.5,7:2.5",[220846]="s45:3,7:2.5",[220860]="s38:5,7:2.5",[220861]="s38:5,7:2.5",[227133]="s45:3.83,7:3.33",[227139]="s45:3.83,7:3.33",[227152]="s41:7.33,7:3.33",[227170]="s41:7.33,7:3.33",[227187]="s45:3.83,7:3.33",[227198]="s41:7.33,7:3.33",[231569]="s38:6.67,7:3.33",[231575]="s3:3.33,7:3.33",[231578]="s3:3.33,7:3.33",[231613]="s45:3.83,7:3.33",[231617]="s45:3.83,7:3.33",[231623]="s7:3.33",[231633]="s7:3.33",[231650]="s38:6.67,7:3.33",[231656]="s38:6.67,7:3.33",[231661]="s45:3.83,7:3.33",[231676]="s7:3.33",[231688]="s38:6.67,7:3.33",[231694]="s38:6.67,7:3.33",[231700]="s45:3.83,7:3.33",[234548]="p38:358:mr",[234570]="p38:358:mr",[270275]="p38:14:mr",[271207]="s5:2",[271214]="s5:2",[272453]="s45:3.83,7:3.33",[272455]="s45:3.83,7:3.33",[272457]="s45:3.83,7:3.33",[272458]="s45:3.83,7:3.33",[272459]="s45:3.83,7:3.33",[272462]="s38:6.67,7:3.33",[272464]="s7:3.33",[272467]="s38:6.67,7:3.33",[272469]="s38:6.67,7:3.33",[272470]="s38:6.67,7:3.33",[272471]="s38:6.67,7:3.33",[272472]="s38:6.67,7:3.33",[272473]="s38:6.67,7:3.33",[272474]="s38:6.67,7:3.33",[272475]="s38:6.67,7:3.33",[272476]="s38:6.67,7:3.33",[272477]="s38:6.67,7:3.33",[272478]="s38:6.67,7:3.33",[272479]="s38:6.67,7:3.33",[272480]="s38:6.67,7:3.33",[272481]="s38:6.67,7:3.33",[272484]="s45:3.83,7:3.33",[272485]="s38:6.67,7:3.33",[272486]="s45:3.83,7:3.33",[272487]="s45:3.83,7:3.33",[272488]="s38:6.67,7:3.33",[272489]="s38:6.67,7:3.33",[272490]="s3:3.33,7:3.33",[272491]="s3:3.33,7:3.33",[272492]="s3:3.33,7:3.33",[272495]="s3:3.33,7:3.33",[272496]="s3:3.33,7:3.33",[272498]="s45:3.83,7:3.33",[272499]="s45:3.83,7:3.33",[272500]="s45:3.83,7:3.33",[272501]="s45:3.83,7:3.33",[272504]="s45:3.83,7:3.33",[272506]="s38:6.67,7:3.33",[272507]="s38:6.67,7:3.33",[272508]="s38:6.67,7:3.33",[272509]="s38:6.67,7:3.33",[272510]="s38:6.67,7:3.33",[272513]="s38:6.67,7:3.33",[272514]="s38:6.67,7:3.33",[272515]="s38:6.67,7:3.33",[272516]="s38:6.67,7:3.33",[272517]="s38:6.67,7:3.33",[272519]="s38:6.67,7:3.33",[272520]="s38:6.67,7:3.33",[272523]="s38:6.67,7:3.33",[272525]="s38:6.67,7:3.33",[272526]="s38:6.67,7:3.33",[272527]="s38:6.67,7:3.33",[272528]="s38:6.67,7:3.33",[272529]="s38:6.67,7:3.33",[272530]="s3:3.33,7:3.33",[272531]="s3:3.33,7:3.33",[272532]="s3:3.33,7:3.33",[272533]="s3:3.33,7:3.33",[272534]="s3:3.33,7:3.33",[272536]="s3:3.33,7:3.33",[272538]="s38:6.67,7:3.33",[272539]="s38:6.67,7:3.33",[272542]="s38:6.67,7:3.33",[272543]="s38:6.67,7:3.33",[272544]="s38:6.67,7:3.33",[272545]="s38:6.67,7:3.33",[272548]="s45:3.83,7:3.33",[272549]="s45:3.83,7:3.33",[272552]="s45:3.83,7:3.33",[272553]="s45:3.83,7:3.33",[272554]="s45:3.83,7:3.33",[272556]="s45:3.83,7:3.33",[272558]="s45:3.83,7:3.33",[272559]="s45:3.83,7:3.33",[272560]="s45:3.83,7:3.33",[272561]="s45:3.83,7:3.33",[272562]="s45:3.83,7:3.33",[272563]="s45:3.83,7:3.33",[272564]="s45:3.83,7:3.33",[272565]="s45:3.83,7:3.33",[272568]="s45:3.83,7:3.33",[272569]="s45:3.83,7:3.33",[272570]="s45:3.83,7:3.33",[272572]="s45:3.83,7:3.33",[272574]="s45:3.83,7:3.33",[272575]="s45:3.83,7:3.33",[272576]="s45:3.83,7:3.33",[272577]="s45:3.83,7:3.33",[272606]="s7:3.33",[272608]="s38:6.67,7:3.33",[272609]="s38:6.67,7:3.33",[272611]="s7:3.33",[272614]="s38:6.67,7:3.33",[272617]="s45:3.83,7:3.33",[272619]="s7:3.33",[272625]="s38:6.67,7:3.33",[272626]="s7:3.33",[272627]="s7:3.33",[272630]="s45:3.83,7:3.33",[272634]="s7:3.33",[272636]="s45:3.83,7:3.33",[272637]="s38:6.67,7:3.33",[272640]="s3:3.33,7:3.33",[272641]="s7:3.33",[272642]="s7:3.33",[272643]="s45:3.83,7:3.33",[272647]="s38:6.67,7:3.33",[272648]="s45:3.83,7:3.33",[272649]="s7:3.33",[272650]="s7:3.33",[272656]="s45:3.83,7:3.33",[272657]="s45:3.83,7:3.33",[272663]="s7:3.33",[272669]="s45:3.83,7:3.33",[272670]="s45:3.83,7:3.33",[272671]="s45:3.83,7:3.33",[272677]="s7:3.33",[272678]="s7:3.33",[272680]="s45:3.83,7:3.33",[272701]="s45:3.83,7:3.33",[272703]="s45:3.83,7:3.33",[272704]="s38:6.67,7:3.33",[272705]="s38:6.67,7:3.33",[272708]="s38:6.67,7:3.33",[272709]="s38:6.67,7:3.33",[272713]="s3:3.33,7:3.33",[272715]="s3:3.33,7:3.33",[272716]="s38:6.67,7:3.33",[272717]="s38:6.67,7:3.33",[272718]="s45:3.83,7:3.33",[272719]="s45:3.83,7:3.33",[272722]="s45:3.83,7:3.33",[272723]="s45:3.83,7:3.33",[272724]="s45:3.83,7:3.33",[272725]="s45:3.83,7:3.33",[272726]="s38:6.67,7:3.33",[272727]="s38:6.67,7:3.33",[272728]="s38:6.67,7:3.33",[272729]="s38:6.67,7:3.33",[272730]="s38:6.67,7:3.33",[272731]="s38:6.67,7:3.33",[272732]="s38:6.67,7:3.33",[272733]="s38:6.67,7:3.33",[272734]="s3:3.33,7:3.33",[272735]="s3:3.33,7:3.33",[272736]="s3:3.33,7:3.33",[272737]="s3:3.33,7:3.33",[272738]="s38:6.67,7:3.33",[272739]="s38:6.67,7:3.33",[272740]="s38:6.67,7:3.33",[272741]="s38:6.67,7:3.33",[272742]="s45:3.83,7:3.33",[272743]="s45:3.83,7:3.33",[272744]="s45:3.83,7:3.33",[272745]="s45:3.83,7:3.33",[272746]="s45:3.83,7:3.33",[272750]="s45:3.83,7:3.33",[272751]="s45:3.83,7:3.33",[272752]="s45:3.83,7:3.33",[272753]="s45:3.83,7:3.33",[272755]="s38:6.67,7:3.33",[272757]="s38:6.67,7:3.33",[272758]="s38:6.67,7:3.33",[272759]="s38:6.67,7:3.33",[272760]="s38:6.67,7:3.33",[272761]="s38:6.67,7:3.33",[272762]="s38:6.67,7:3.33",[272763]="s38:6.67,7:3.33",[272764]="s38:6.67,7:3.33",[272765]="s38:6.67,7:3.33",[272766]="s38:6.67,7:3.33",[272768]="s38:6.67,7:3.33",[272771]="s3:3.33,7:3.33",[272772]="s3:3.33,7:3.33",[272774]="s3:3.33,7:3.33",[272775]="s3:3.33,7:3.33",[272776]="s3:3.33,7:3.33",[272777]="s3:3.33,7:3.33",[272780]="s45:3.83,7:3.33",[272781]="s45:3.83,7:3.33",[272782]="s45:3.83,7:3.33",[272783]="s45:3.83,7:3.33",[272784]="s45:3.83,7:3.33",[272785]="s45:3.83,7:3.33",[272786]="s38:6.67,7:3.33",[272787]="s38:6.67,7:3.33",[272788]="s38:6.67,7:3.33",[272789]="s38:6.67,7:3.33",[272792]="s38:6.67,7:3.33",[272793]="s38:6.67,7:3.33",[272794]="s45:3.83,7:3.33",[272796]="s45:3.83,7:3.33",[272800]="s45:3.83,7:3.33",[272801]="s45:3.83,7:3.33",[272802]="s45:3.83,7:3.33",[272803]="s45:3.83,7:3.33",[272804]="s45:3.83,7:3.33",[272805]="s45:3.83,7:3.33",[272807]="s45:3.83,7:3.33",[272808]="s45:3.83,7:3.33",[272810]="s45:3.83,7:3.33",[272812]="s45:3.83,7:3.33",[272814]="s45:3.83,7:3.33",[272815]="s45:3.83,7:3.33",[272816]="s45:3.83,7:3.33",[272817]="s45:3.83,7:3.33",[272818]="s45:3.83,7:3.33",[272819]="s45:3.83,7:3.33",[272820]="s45:3.83,7:3.33",[272821]="s45:3.83,7:3.33",[272823]="s45:3.83,7:3.33",[272824]="s45:3.83,7:3.33",[272852]="s7:3.33",[272853]="s7:3.33",[272854]="s7:3.33",[272855]="s7:3.33",[273044]="s6:2",[273051]="s6:2",[273329]="s7:3.33",[273330]="s7:3.33",[273331]="s7:3.33",[273332]="s7:3.33",[273333]="s7:3.33",[273334]="s7:3.33",[273336]="s45:3.83,7:3.33",[273337]="s45:3.83,7:3.33",[273340]="s45:3.83,7:3.33",[273341]="s45:3.83,7:3.33",[273342]="s45:3.83,7:3.33",[273343]="s45:3.83,7:3.33",[273344]="s7:3.33",[273345]="s7:3.33",[273348]="s7:3.33",[273349]="s7:3.33",[273350]="s7:3.33",[273351]="s7:3.33",[273355]="s7:3.33",[273356]="s7:3.33",[273357]="s7:3.33",[273358]="s7:3.33",[273359]="s7:3.33",[273360]="s7:3.33",[273363]="s7:3.33",[273365]="s7:3.33",[273368]="s45:3.83,7:3.33",[273370]="s45:3.83,7:3.33",[273371]="s45:3.83,7:3.33",[273373]="s7:3.33",[273374]="s7:3.33",[273375]="s7:3.33",[273377]="s7:3.33",[273379]="s7:3.33",[273380]="s7:3.33",[273382]="s45:3.83,7:3.33",[273383]="s45:3.83,7:3.33",[273384]="s45:3.83,7:3.33",[273385]="s45:3.83,7:3.33",[273386]="s45:3.83,7:3.33",[273387]="s45:3.83,7:3.33",[273391]="s45:3.83,7:3.33",[273392]="s45:3.83,7:3.33",[273393]="s45:3.83,7:3.33",[273394]="s45:3.83,7:3.33",[273395]="s45:3.83,7:3.33",[273396]="s45:3.83,7:3.33",[273399]="s7:3.33",[273400]="s7:3.33",[273401]="s7:3.33",[273402]="s7:3.33",[273403]="s7:3.33",[273404]="s7:3.33",[273405]="s45:3.83,7:3.33",[273406]="s45:3.83,7:3.33",[273407]="s45:3.83,7:3.33",[273408]="s45:3.83,7:3.33",[273410]="s45:3.83,7:3.33",[273411]="s45:3.83,7:3.33",[273413]="s7:3.33",[273414]="s7:3.33",[273415]="s7:3.33",[273416]="s7:3.33",[273418]="s7:3.33",[273419]="s7:3.33",[273421]="s7:3.33",[273422]="s7:3.33",[273423]="s7:3.33",[273424]="s7:3.33",[273426]="s7:3.33",[273427]="s7:3.33",[273429]="s7:3.33",[273431]="s7:3.33",[273433]="s7:3.33",[273434]="s7:3.33",[273435]="s7:3.33",[273436]="s7:3.33",[273443]="s7:3.33",[273445]="s7:3.33",[273447]="s7:3.33",[273448]="s7:3.33",[273817]="p38:12:mr",[274176]="s45:3.83,7:3.33",[274177]="s38:6.67,7:3.33",[274178]="s45:3.83,7:3.33",[274179]="s45:3.83,7:3.33",[274180]="s38:6.67,7:3.33",[274181]="s38:6.67,7:3.33",[274183]="s38:6.67,7:3.33",[274184]="s38:6.67,7:3.33",[274187]="s38:6.67,7:3.33",[274188]="s38:6.67,7:3.33",[274189]="s38:6.67,7:3.33",[274190]="s38:6.67,7:3.33",[274192]="s38:6.67,7:3.33",[274193]="s45:3.83,7:3.33",[274194]="s38:6.67,7:3.33",[274195]="s45:3.83,7:3.33",[274196]="s38:6.67,7:3.33",[274197]="s45:3.83,7:3.33",[274198]="s45:3.83,7:3.33",[274199]="s45:3.83,7:3.33",[274202]="s45:3.83,7:3.33",[274203]="s45:3.83,7:3.33",[274204]="s45:3.83,7:3.33",[274205]="s45:3.83,7:3.33",[274206]="s7:3.33",[274207]="s7:3.33",[274210]="s7:3.33",[274211]="s7:3.33",[274212]="s7:3.33",[274213]="s7:3.33",[274217]="s7:3.33",[274218]="s7:3.33",[274219]="s7:3.33",[274220]="s7:3.33",[274221]="s7:3.33",[274222]="s7:3.33",[274226]="s45:3.83,7:3.33",[274227]="s45:3.83,7:3.33",[274230]="s45:3.83,7:3.33",[274231]="s45:3.83,7:3.33",[274232]="s45:3.83,7:3.33",[274233]="s45:3.83,7:3.33",[274236]="s45:3.83,7:3.33",[274237]="s45:3.83,7:3.33",[274238]="s45:3.83,7:3.33",[274239]="s45:3.83,7:3.33",[274240]="s45:3.83,7:3.33",[274241]="s45:3.83,7:3.33",[274244]="s7:3.33",[274245]="s7:3.33",[274246]="s7:3.33",[274247]="s7:3.33",[274250]="s7:3.33",[274251]="s7:3.33",[274252]="s7:3.33",[274253]="s7:3.33",[274254]="s7:3.33",[274255]="s7:3.33",[274256]="s7:3.33",[274258]="s7:3.33",[275005]="s12:1,armor:20",[275006]="s12:1,armor:20",[276741]="s7:3",[276746]="s7:3",[277117]="s32:0.17,38:3.33",[286978]="s5:2",[286979]="s5:2",[286980]="s5:2",[286987]="s6:2",[286988]="s6:2",[286989]="s6:2",[287012]="s12:1,armor:20",[287013]="s12:1,armor:20",[287014]="s12:1,armor:20",[287019]="s7:3",[287020]="s7:3",[287021]="s7:3"}
 ns.gfInst = {[33]="Shadowfang Keep^dungeon^1421^44.72^67.77^Silverpine Forest^f^Rethilgore;Razorclaw the Butcher;Baron Silverlaine;Commander Springvale;Odo the Blindwatcher;Fenrus the Devourer;Wolf Master Nandos;Archmage Arugal",[34]="Stormwind Stockade^dungeon^1429^19.81^35.55^Elwynn Forest^f^Targorr the Dread;Kam Deepfury;Hamhock;Dextren Ward;Bazil Thredd",[36]="Deadmines^dungeon^1436^38.16^77.48^Westfall^f^Rhahk'Zor;Sneed;Miner Johnson;Gilnid;Captain Greenskin;Mr. Smite;Cookie;Edwin VanCleef",[43]="Wailing Caverns^dungeon^1413^47.69^34.98^The Barrens^f^Lady Anacondra;Lord Cobrahn;Kresh;Lord Pythas;Skum;Lord Serpentis;Verdan the Everliving;Mutanus the Devourer",[47]="Razorfen Kraul^dungeon^1413^42.27^89.87^The Barrens^f^Roogug;Aggem Thorncurse;Death Speaker Jargba;Overlord Ramtusk;Agathelos the Raging;Charlga Razorflank",[48]="Blackfathom Deeps^dungeon^1440^16.5^11.03^Ashenvale^f^Ghamoo-ra;Lady Sarevess;Geilhast;Lorgus Jett;Old Serra'kis;Twilight Lord Kelris;Aku'mai",[70]="Uldaman^dungeon^1418^35.21^10.29^Badlands^f^Revelosh;The Lost Dwarves;Ironaya;Obsidian Sentinel;Ancient Stone Keeper;Galgann Firehammer;Grimlok;Archaedas",[90]="Gnomeregan^dungeon^1426^17.67^39.15^Dun Morogh^f^Viscous Fallout;Electrocutioner 6000;Crowd Pummeler 9-60;Mekgineer Thermaplugg;Grubbis",[109]="Sunken Temple^dungeon^1435^77.3^35.92^Swamp of Sorrows^f^Atal'alarion;Avatar of Hakkar;Shade of Eranikus;Hazzas;Morphaz;Weaver;Dreamscythe;Jammal'an the Prophet",[129]="Razorfen Downs^dungeon^1413^50.91^92.88^The Barrens^f^Tuten'kash;Plaguemaw the Rotting;Mordresh Fire Eye;Ragglesnout;Glutton;Amnennar the Coldbringer",[189]="Scarlet Monastery^dungeon^1420^85.08^31.38^Tirisfal Glades^f^Interrogator Vishas;Bloodmage Thalnos;Houndmaster Loksey;Arcanist Doan;Herod;High Inquisitor Fairbanks;High Inquisitor Whitemane",[209]="Zul'Farrak^dungeon^1446^38.73^19.9^Tanaris^f^Hydromancer Velratha;Gahz'rilla;Antu'sul;Theka the Martyr;Witch Doctor Zum'rah;Nekrum Gutchewer;Shadowpriest Sezz'ziz;Chief Ukorz Sandscalp",[229]="Blackrock Spire^dungeon^1428^32.99^25.17^Burning Steppes^f^Highlord Omokk;Shadow Hunter Vosh'gajin;War Master Voone;Mother Smolderweb;Urok Doomhowl;Quartermaster Zigris;Halycon;Gizrul the Slavener;Overlord Wyrmthalak;Pyroguard Emberseer;Warchief Rend Blackhand;The Beast;General Drakkisath;Lord Valthalak",[230]="Blackrock Depths^dungeon^1427^27.15^72.48^Searing Gorge^f^High Interrogator Gerstahn;Lord Roccor;Houndmaster Grebmar;Ring of Law;Pyromancer Loregrain;Lord Incendius;Warder Stilgiss;Fineous Darkvire;Bael'Gar;General Angerforge;Golem Lord Argelmach;Hurley Blackbreath;Phalanx;Ribbly Screwspigot;Plugger Spazzring;The Vault;Ambassador Flamelash;The Seven;Magmus;Princess Moira Bronzebeard;Emperor Dagran Thaurissan",[249]="Onyxia's Lair^raid^1445^52.9^77.71^Dustwallow Marsh^f^Onyxia",[289]="Scholomance^dungeon^1422^69.05^72.97^Western Plaguelands^f^Kirtonos;Jandice Barov;Rattlegore;Marduk Blackpool;Vectus;Kormok;Ras Frostwhisperer;Instructor Malicia;Doctor Theolen Krastinov;Lorekeeper Polkelt;The Ravenian;Lord Alexei Barov;Lady Illucia Barov;Darkmaster Gandling",[329]="Stratholme^dungeon^1423^26.09^10.44^Eastern Plaguelands^f^Hearthsinger Forresten;Timmy the Cruel;Malor the Zealous;Cannon Master Willey;Archivist Galford;Balnazzar;The Unforgiven;Baroness Anastari;Nerub'enkan;Maleki the Pallid;Magistrate Barthilas;Ramstein the Gorger;Baron Rivendare;Black Guard Swordsmith;Crimson Hammersmith;Ezra Grimm;Postmaster Malown;Skul;Stonespine",[349]="Maraudon^dungeon^1443^29.1^62.87^Desolace^f^Noxxion;Razorlash;Tinkerer Gizlock;Lord Vyletongue;Celebras the Cursed;Landslide;Rotgrip;Princess Theradras",[389]="Ragefire Chasm^dungeon^1454^52.96^48.87^Orgrimmar^f^Oggleflint;Taragaman the Hungerer;Jergosh the Invoker;Bazzalan",[429]="Dire Maul^dungeon^1444^62.04^33.27^Feralas^f^Zevrim Thornhoof;Hydrospawn;Lethtendris;Pusillin;Alzzin the Wildshaper;Tendris Warpwood;Illyanna Ravenoak;Magister Kalendris;Immol'thar;Prince Tortheldrin;Guard Mol'dar;Stomper Kreeg;Guard Fengus;Guard Slip'kik;Captain Kromcrush;Cho'Rush the Observer;King Gordok;Lord Hel'nurath;Tsu'zee",[2959]="City of Dalaran^dungeon^1421^69.6^46.1^Silverpine Forest^f^Arcane Anomaly;Fel Ancient;Mana Devourer;Mana Elemental;Unstable Sentinel;Lyn the Ignored;Atrexis the Grave Knight;Mana Wraith;Shade of the Archmage",[2998]="Excavation Site: Wetlands^dungeon^1437^24.5^73.4^Wetlands^f^Saltspine;Shadetooth;Highland Horror;Relic Guardian",[2999]="Ruins of Lordaeron^dungeon^1420^63.3^67.5^Tirisfal Glades^f^Witherfang;The Abandoned;The Butcher;Lordaeron Captain;Viktor the Vile;Bjork;Rath'mael",[3065]="The Hall of Thanes^dungeon^1455^77.1^51.3^Ironforge^f^Faldrim Anvilmar;Infurnus;Plunder;Durgen Dirgehammer"}
-ns.gfRare = {[61]="Thuros Lightfingers^1429,52.7,58.9;1429,28.6,59.9;1429,29.2,58;1429,30.8,57.1;1429,50.5,82.9;1429,89.9,79.5;1429,89.3,79.3",[79]="Narg the Taskmaster^1429,40.9,77.5",[99]="Morgaine the Sly^1429,30.8,64.7",[100]="Gruff Swiftbite^1429,27.7,86;1429,26.3,86.7;1429,27.9,88.2;1429,25.4,89.8;1429,25.9,92.6",[471]="Mother Fang^1429,62.1,48.1",[472]="Fedfennel^1429,69.1,38.9;1429,67.9,39.5;1429,66.5,40.9;1429,68.1,44.9",[506]="Sergeant Brashclaw^1436,36.9,31.9",[507]="Fenros^1431,61.7,36.8;1431,61.5,39;1431,60.7,40.7;1431,60.8,43.7;1431,62.2,45.9;1431,61.2,49.9;1431,63.9,51.8;1431,63.7,47.1",[519]="Slark^1436,47,10.9",[520]="Brack^1436,27.3,44.5",[521]="Lupos^1431,32.6,25.8;1431,70.6,26.6;1431,67.3,26.8;1431,64.5,26.7;1431,62,24.9;1431,61.2,22.8;1431,38.3,25.3;1431,36.3,24.4",[573]="Foe Reaper 4000^1436,44.8,35.4;1436,51.4,68.4;1436,50.5,69.3;1436,50.1,67.1;1436,47.7,68.9;1436,47.3,67;1436,46.4,66;1436,46.2,63.2",[574]="Naraxis^1431,86.4,47.6",[584]="Kazon^1433,29.8,8.3;1433,31.8,12;1433,31.3,9.4;1433,29.9,6.7",[596]="Brainwashed Noble^1436,44,78.3",[599]="Marisa du'Paige^1436,42.2,79.9;1436,43.9,79.1;1436,44.2,76.8",[616]="Chatter^1433,47,45.2;1433,47,32.6;1433,45.5,34.6;1433,46.3,38.7;1433,47.4,36.1;1433,50.1,37.7;1433,49.7,41.8;1433,53.2,48.3",[771]="Commander Felstrom^1431,18,37.9;1431,13.2,36.2;1431,14.8,36.5;1431,16.3,37.4;1431,18.5,35.7;1431,16.5,35.7;1431,16.8,34.3;1431,14.8,33.3",[1037]="Dragonmaw Battlemaster^1437,52.9,54",[1112]="Leech Widow^1437,47.3,59.2",[1119]="Hammerspine^1426,71.5,51.3",[1130]="Bjarn^1426,55.6,58.5;1426,62.6,58.4;1426,59.4,58.4;1426,52.8,58.5",[1132]="Timber^1426,34.2,41.8;1426,33.5,43.7;1426,34.1,42.6",[1137]="Edan the Howler^1426,39,47.5;1426,42.2,49.4",[1260]="Great Father Arctikus^1426,22.8,52.1;1426,21.6,51.8;1426,22.5,54.2;1426,23.8,51;1426,24.2,52.6;1426,23.5,54.6",[1424]="Master Digger^1436,46.4,19.1",[1425]="Grizlak^",[1531]="Lost Soul^1420,53.2,48.4;1420,53.3,45.6;1420,44.6,40.5",[1533]="Tormented Spirit^1420,45.6,31.6",[1843]="Foreman Jerris^1422,45.6,9.2",[1848]="Lord Maldazzar^1422,54.2,80.4",[1910]="Muad^1420,36.5,42.4",[1936]="Farmer Solliden^1420,38,49.6;1420,34.1,52.1;1420,37.1,49.5;1420,38,52.2",[1944]="Rot Hide Bruiser^1421,64.7,23",[2090]="Ma'ruk Wyrmscale^1437,48.1,74.7",[2108]="Garneg Charskull^1437,38.4,46.1",[2191]="Licillin^1439,45.7,36.4",[2283]="Ravenclaw Regent^1421,56.8,70.2",[2453]="Lo'Grosh^1416,52.1,46.9;1416,47.5,32.3",[2541]="Lord Sakrasis^1434,28.3,62.6;1434,28.9,62",[2600]="Singer^1417,32.3,31",[2603]="Kovork^1417,30.4,43.8;1417,33,44;1417,31.8,46.2",[2606]="Nimar the Slayer^1417,64.6,73.2;1417,64.4,74.7;1417,61.3,72.5;1417,60.2,72.3;1417,63.9,68.6;1417,63.2,67.7;1417,66.4,64;1417,65.6,63.5",[2749]="Siege Golem^1418,19.9,56.6;1418,15.9,59.2;1418,11.6,59.1;1418,8.6,61.8;1418,5.5,59.5;1418,15.8,65.3;1418,19.1,60.6;1418,24.6,55.6",[2751]="War Golem^1418,52.4,19.5;1418,49.4,12.1;1418,45.4,33.5",[2752]="Rumbler^1418,14.7,89.3;1418,13.9,86.1;1418,4.8,81.8;1427,80.9,75.6",[2754]="Anathemus^1418,23.7,74.2",[3056]="Ghost Howl^1412,34.7,34.2;1412,47.1,47.8;1412,46.7,25.5",[3068]="Mazzranache^1412,49.1,48.7",[3253]="Silithid Harvester^1413,43.1,70.1",[3270]="Elder Mystic Razorsnout^1413,59.2,24.4",[3295]="Sludge Beast^1413,56.7,8.2",[3398]="Gesharahan^1413,46.5,39.5",[3470]="Rathorian^1413,48,19.2",[3735]="Apothecary Falthis^1440,33.2,21.1;1440,32.6,22;1440,33.2,21.9",[3792]="Terrowulf Packlord^1440,49.8,39.6",[4015]="Pridewing Patriarch^1442,53.8,36.3;1442,47.8,46.7",[4030]="Vengeful Ancient^1442,30.4,68.1",[4132]="Silithid Ravager^1441,68.4,82.3",[4438]="Razorfen Spearhide^",[5347]="Antilus the Soarer^1444,55.6,74.2",[5785]="Sister Hatelash^1443,90,37.1",[5787]="Enforcer Emilgund^1412,40.7,26.3",[5797]="Aean Swiftriver^1413,48.5,79.7",[5798]="Thora Feathermoon^1413,48.5,79.7",[5799]="Hannah Bladeleaf^1413,48.5,79.7",[5800]="Marcus Bel^1413,48.5,79.7",[5809]="Watch Commander Zalaphil^1411,59.2,58.5;1411,59.9,59",[5822]="Felweaver Scornn^1411,52.8,9;1411,53,7.3;1411,51.7,9.6",[5824]="Captain Flat Tusk^1411,42.6,39;1411,44.9,50.5;1411,38.7,54",[5826]="Geolord Mottle^1411,43.2,39.3;1411,47.2,49.9;1411,43.8,50.5",[5827]="Brontus^1413,47.3,73.2",[5829]="Snort the Heckler^1413,41.2,22.2",[5830]="Sister Rathtalon^1413,40.1,17",[5831]="Swiftmane^1413,61.2,34.5",[5832]="Thunderstomp^1413,48.1,79.8",[5835]="Foreman Grills^1413,56.4,8.2",[5837]="Stonearm^1413,42,24.7;1413,46.6,23;1413,42.2,27.3",[5838]="Brokespear^1413,57.1,41.2;1413,54.4,46.5;1413,53.4,40;1413,56.7,43.7;1413,53,44.6",[5841]="Rocklance^1413,53.6,45.5",[5842]="Takk the Leaper^1413,59.6,8.3",[5847]="Heggin Stonewhisker^1413,47.1,84",[5849]="Digger Flameforge^1413,47.5,85.5",[5851]="Captain Gerogg Hammertoe^1413,49.5,83.9",[5859]="Hagg Taurenbane^1413,43.2,83.2;1413,44.3,82.9;1413,41.6,78.8",[5863]="Geopriest Gukk'rok^1413,43.2,52.1",[5865]="Dishu^1413,49.6,15.8",[5916]="Sentinel Amarassan^1442,35.3,15",[5931]="Foreman Rigger^1442,66.7,52.3",[5933]="Achellios the Banished^1441,22.7,37.5",[6118]="Varo'then's Ghost^1447,13.2,74.2",[6488]="Fallen Champion^",[6489]="Ironspine^",[6490]="Azshir the Sleepless^",[6583]="Gruff^1449,38.1,75.5",[7016]="Lady Vespira^1439,57.8,21.4;1439,61.5,18.7;1439,58.8,16.6;1439,61,21.8;1439,57.9,18.5;1439,59.9,15.8;1439,59.9,23.4",[7017]="Lord Sinslayer^1439,56.6,34.9;1439,55.5,36.3",[7104]="Dessecus^1448,57.8,22.3",[8199]="Warleader Krazzilak^1446,38.8,21.7",[8202]="Cyclok the Mad^1446,41.3,54.7",[8207]="Greater Firebird^1446,49.4,36",[8217]="Mith'rethis the Enchanter^1425,63.9,77.6",[8219]="Zul'arek Hatefowler^1425,32.4,56.9",[8277]="Rekk'tilac^1427,61.9,73.2;1427,53,70.9;1427,30.3,73;1427,35,28;1427,59.7,29.3",[8281]="Scald^1427,51.2,46.8;1427,36,55.7",[8282]="Highlord Mastrogonde^1427,14.5,37.2;1427,29.3,28;1427,30.5,25.9;1427,29.5,26.4",[8503]="Gibblewilt^1426,24.2,43.6;1426,26.4,36.4",[9042]="Verek^",[9218]="Spirestone Battle Lord^",[9604]="Gorgon'och^1428,80.5,41.5;1428,77.9,41.5;1428,79.4,45.4;1428,79.8,42.3;1428,77.2,43.1",[10078]="Terrorspark^1428,41.9,46.5;1428,42.3,44.7;1428,45.9,43.5;1428,49.1,43.1;1428,68.4,31.4;1428,63.6,37.8;1428,51.2,42.9",[10080]="Sandarr Dunereaver^",[10081]="Dustwraith^",[10082]="Zerillis^",[10200]="Rak'shiri^1452,51.1,10.8",[10356]="Bayne^1420,39.9,42.2",[10357]="Ressan the Needler^1420,42.9,67.6",[10358]="Fellicent's Shade^1420,77,60.4",[10359]="Sri'skulk^1420,88.2,51.4",[10822]="Warlord Thresh'jin^1423,63.3,8.8",[12431]="Gorefang^1421,59.5,7.6",[12432]="Old Vicejaw^1421,53.8,51.9",[14230]="Burgle Eye^1445,57.9,15.8;1445,59.1,9.3;1445,62.5,19.2;1445,63.9,27",[14234]="Hayoc^1445,55.3,67;1445,52.1,62.5",[14235]="The Rot^1445,51.6,59;1445,52.8,54.1;1445,51,50.9;1445,52.3,55.8;1445,52.9,57.4",[14267]="Emogg the Crusher^1432,73.1,27",[14269]="Seeker Aqualon^1433,55,56.2;1433,57.3,61.2;1433,62,71.4",[14270]="Squiddic^1433,33.6,56.3;1433,33.1,54.3;1433,33.3,52.7;1433,34.6,53.2;1433,36.7,51.1;1433,37.1,50.5;1433,38.1,51.5;1433,40.2,50.4",[14271]="Ribchaser^1433,11.1,65.3;1433,10.3,66.4;1433,9,65.5;1433,8.5,62.5;1433,9.3,61.1;1433,11.4,63;1433,14.5,61.7;1433,25.7,80.5",[14272]="Snarlflare^1433,37.4,31;1433,42.6,33.5;1433,42.9,35.1;1433,44.5,33.1;1433,39.1,33.3;1433,37.6,33.4;1433,35.1,32.7;1433,38.9,29.7",[14273]="Boulderheart^1433,83.8,66.8",[14275]="Tamra Stormpike^1424,70.7,78.1;1424,73.3,81.1;1424,72.3,82.3",[14277]="Lady Zephris^1424,64.5,79.7",[14278]="Ro'Bark^1424,65.7,60.2",[14280]="Big Samras^1424,86,39.9",[14281]="Jimmy the Bleeder^1416,58.6,69.3",[14430]="Duskstalker^1438,58.1,76.6",[14431]="Fury Shelda^1438,34.4,34.7",[14432]="Threggil^1438,52,50.5",[211965]="Carrodin^",[214456]="Dro'zem the Blasphemous^",[217836]="Needletooth^",[250936]="Den'dralass^",[255887]="Slydris^",[256028]="The Lost One^",[256410]="Reginald Holmsby^",[256492]="Fernfeather^",[257034]="Mad Marrius^",[258032]="Twilight Forgemaster^",[259385]="Rare #259385^",[259394]="Snapbeak the Quick^",[259398]="Galemender Delanea^",[259758]="Gul'gash^",[259801]="Mosh'gra^",[263141]="Scaldaron^",[271080]="Blightsculler^",[276061]="Decrepit Harvester^",[276089]="The Condemned One^",[276099]="Wrathvine^",[276105]="Stormherald Ukta^",[276109]="Snarlsnout^",[276111]="Ghostfang^",[276189]="Matriarch Bristlefur^",[276194]="Dustwind Eggtender^"}
+ns.gfRare = {[61]="Thuros Lightfingers^1429,52.7,58.9;1429,28.6,59.9;1429,29.2,58;1429,30.8,57.1;1429,50.5,82.9;1429,89.9,79.5;1429,89.3,79.3",[79]="Narg the Taskmaster^1429,40.9,77.5",[99]="Morgaine the Sly^1429,30.8,64.7",[100]="Gruff Swiftbite^1429,27.7,86;1429,26.3,86.7;1429,27.9,88.2;1429,25.4,89.8;1429,25.9,92.6",[471]="Mother Fang^1429,62.1,48.1",[472]="Fedfennel^1429,69.1,38.9;1429,67.9,39.5;1429,66.5,40.9;1429,68.1,44.9",[506]="Sergeant Brashclaw^1436,36.9,31.9",[507]="Fenros^1431,61.7,36.8;1431,61.5,39;1431,60.7,40.7;1431,60.8,43.7;1431,62.2,45.9;1431,61.2,49.9;1431,63.9,51.8;1431,63.7,47.1",[519]="Slark^1436,47,10.9",[520]="Brack^1436,27.3,44.5",[521]="Lupos^1431,32.6,25.8;1431,70.6,26.6;1431,67.3,26.8;1431,64.5,26.7;1431,62,24.9;1431,61.2,22.8;1431,38.3,25.3;1431,36.3,24.4",[573]="Foe Reaper 4000^1436,44.8,35.4;1436,51.4,68.4;1436,50.5,69.3;1436,50.1,67.1;1436,47.7,68.9;1436,47.3,67;1436,46.4,66;1436,46.2,63.2",[574]="Naraxis^1431,86.4,47.6",[584]="Kazon^1433,29.8,8.3;1433,31.8,12;1433,31.3,9.4;1433,29.9,6.7",[596]="Brainwashed Noble^1436,44,78.3",[599]="Marisa du'Paige^1436,42.2,79.9;1436,43.9,79.1;1436,44.2,76.8",[616]="Chatter^1433,47,45.2;1433,47,32.6;1433,45.5,34.6;1433,46.3,38.7;1433,47.4,36.1;1433,50.1,37.7;1433,49.7,41.8;1433,53.2,48.3",[771]="Commander Felstrom^1431,18,37.9;1431,13.2,36.2;1431,14.8,36.5;1431,16.3,37.4;1431,18.5,35.7;1431,16.5,35.7;1431,16.8,34.3;1431,14.8,33.3",[1037]="Dragonmaw Battlemaster^1437,52.9,54",[1112]="Leech Widow^1437,47.3,59.2",[1119]="Hammerspine^1426,71.5,51.3",[1130]="Bjarn^1426,55.6,58.5;1426,62.6,58.4;1426,59.4,58.4;1426,52.8,58.5",[1132]="Timber^1426,34.2,41.8;1426,33.5,43.7;1426,34.1,42.6",[1137]="Edan the Howler^1426,39,47.5;1426,42.2,49.4",[1260]="Great Father Arctikus^1426,22.8,52.1;1426,21.6,51.8;1426,22.5,54.2;1426,23.8,51;1426,24.2,52.6;1426,23.5,54.6",[1424]="Master Digger^1436,46.4,19.1",[1425]="Grizlak^",[1531]="Lost Soul^1420,53.2,48.4;1420,53.3,45.6;1420,44.6,40.5",[1533]="Tormented Spirit^1420,45.6,31.6",[1843]="Foreman Jerris^1422,45.6,9.2",[1848]="Lord Maldazzar^1422,54.2,80.4",[1910]="Muad^1420,36.5,42.4",[1936]="Farmer Solliden^1420,38,49.6;1420,34.1,52.1;1420,37.1,49.5;1420,38,52.2",[1944]="Rot Hide Bruiser^1421,64.7,23",[2090]="Ma'ruk Wyrmscale^1437,48.1,74.7",[2108]="Garneg Charskull^1437,38.4,46.1",[2191]="Licillin^1439,45.7,36.4",[2283]="Ravenclaw Regent^1421,56.8,70.2",[2453]="Lo'Grosh^1416,52.1,46.9;1416,47.5,32.3",[2541]="Lord Sakrasis^1434,28.3,62.6;1434,28.9,62",[2600]="Singer^1417,32.3,31",[2603]="Kovork^1417,30.4,43.8;1417,33,44;1417,31.8,46.2",[2606]="Nimar the Slayer^1417,64.6,73.2;1417,64.4,74.7;1417,61.3,72.5;1417,60.2,72.3;1417,63.9,68.6;1417,63.2,67.7;1417,66.4,64;1417,65.6,63.5",[2749]="Siege Golem^1418,19.9,56.6;1418,15.9,59.2;1418,11.6,59.1;1418,8.6,61.8;1418,5.5,59.5;1418,15.8,65.3;1418,19.1,60.6;1418,24.6,55.6",[2751]="War Golem^1418,52.4,19.5;1418,49.4,12.1;1418,45.4,33.5",[2752]="Rumbler^1418,14.7,89.3;1418,13.9,86.1;1418,4.8,81.8;1427,80.9,75.6",[2754]="Anathemus^1418,23.7,74.2",[3056]="Ghost Howl^1412,34.7,34.2;1412,47.1,47.8;1412,46.7,25.5",[3068]="Mazzranache^1412,49.1,48.7",[3253]="Silithid Harvester^1413,43.1,70.1",[3270]="Elder Mystic Razorsnout^1413,59.2,24.4",[3295]="Sludge Beast^1413,56.7,8.2",[3398]="Gesharahan^1413,46.5,39.5",[3470]="Rathorian^1413,48,19.2",[3735]="Apothecary Falthis^1440,33.2,21.1;1440,32.6,22;1440,33.2,21.9",[3792]="Terrowulf Packlord^1440,49.8,39.6",[4015]="Pridewing Patriarch^1442,53.8,36.3;1442,47.8,46.7",[4030]="Vengeful Ancient^1442,30.4,68.1",[4132]="Silithid Ravager^1441,68.4,82.3",[4438]="Razorfen Spearhide^",[5347]="Antilus the Soarer^1444,55.6,74.2",[5785]="Sister Hatelash^1443,90,37.1",[5787]="Enforcer Emilgund^1412,40.7,26.3",[5797]="Aean Swiftriver^1413,48.5,79.7",[5798]="Thora Feathermoon^1413,48.5,79.7",[5799]="Hannah Bladeleaf^1413,48.5,79.7",[5800]="Marcus Bel^1413,48.5,79.7",[5809]="Watch Commander Zalaphil^1411,59.2,58.5;1411,59.9,59",[5822]="Felweaver Scornn^1411,52.8,9;1411,53,7.3;1411,51.7,9.6",[5824]="Captain Flat Tusk^1411,42.6,39;1411,44.9,50.5;1411,38.7,54",[5826]="Geolord Mottle^1411,43.2,39.3;1411,47.2,49.9;1411,43.8,50.5",[5827]="Brontus^1413,47.3,73.2",[5829]="Snort the Heckler^1413,41.2,22.2",[5830]="Sister Rathtalon^1413,40.1,17",[5831]="Swiftmane^1413,61.2,34.5",[5832]="Thunderstomp^1413,48.1,79.8",[5835]="Foreman Grills^1413,56.4,8.2",[5837]="Stonearm^1413,42,24.7;1413,46.6,23;1413,42.2,27.3",[5838]="Brokespear^1413,57.1,41.2;1413,54.4,46.5;1413,53.4,40;1413,56.7,43.7;1413,53,44.6",[5841]="Rocklance^1413,53.6,45.5",[5842]="Takk the Leaper^1413,59.6,8.3",[5847]="Heggin Stonewhisker^1413,47.1,84",[5849]="Digger Flameforge^1413,47.5,85.5",[5851]="Captain Gerogg Hammertoe^1413,49.5,83.9",[5859]="Hagg Taurenbane^1413,43.2,83.2;1413,44.3,82.9;1413,41.6,78.8",[5863]="Geopriest Gukk'rok^1413,43.2,52.1",[5865]="Dishu^1413,49.6,15.8",[5916]="Sentinel Amarassan^1442,35.3,15",[5931]="Foreman Rigger^1442,66.7,52.3",[5933]="Achellios the Banished^1441,22.7,37.5",[6118]="Varo'then's Ghost^1447,13.2,74.2",[6488]="Fallen Champion^",[6489]="Ironspine^",[6490]="Azshir the Sleepless^",[6583]="Gruff^1449,38.1,75.5",[7016]="Lady Vespira^1439,57.8,21.4;1439,61.5,18.7;1439,58.8,16.6;1439,61,21.8;1439,57.9,18.5;1439,59.9,15.8;1439,59.9,23.4",[7017]="Lord Sinslayer^1439,56.6,34.9;1439,55.5,36.3",[7104]="Dessecus^1448,57.8,22.3",[8199]="Warleader Krazzilak^1446,38.8,21.7",[8202]="Cyclok the Mad^1446,41.3,54.7",[8207]="Greater Firebird^1446,49.4,36",[8217]="Mith'rethis the Enchanter^1425,63.9,77.6",[8219]="Zul'arek Hatefowler^1425,32.4,56.9",[8277]="Rekk'tilac^1427,61.9,73.2;1427,53,70.9;1427,30.3,73;1427,35,28;1427,59.7,29.3",[8281]="Scald^1427,51.2,46.8;1427,36,55.7",[8282]="Highlord Mastrogonde^1427,14.5,37.2;1427,29.3,28;1427,30.5,25.9;1427,29.5,26.4",[8503]="Gibblewilt^1426,24.2,43.6;1426,26.4,36.4",[9042]="Verek^",[9218]="Spirestone Battle Lord^",[9604]="Gorgon'och^1428,80.5,41.5;1428,77.9,41.5;1428,79.4,45.4;1428,79.8,42.3;1428,77.2,43.1",[10078]="Terrorspark^1428,41.9,46.5;1428,42.3,44.7;1428,45.9,43.5;1428,49.1,43.1;1428,68.4,31.4;1428,63.6,37.8;1428,51.2,42.9",[10080]="Sandarr Dunereaver^",[10081]="Dustwraith^",[10082]="Zerillis^",[10200]="Rak'shiri^1452,51.1,10.8",[10356]="Bayne^1420,39.9,42.2",[10357]="Ressan the Needler^1420,42.9,67.6",[10358]="Fellicent's Shade^1420,77,60.4",[10359]="Sri'skulk^1420,88.2,51.4",[10822]="Warlord Thresh'jin^1423,63.3,8.8",[12431]="Gorefang^1421,59.5,7.6",[12432]="Old Vicejaw^1421,53.8,51.9",[14230]="Burgle Eye^1445,57.9,15.8;1445,59.1,9.3;1445,62.5,19.2;1445,63.9,27",[14235]="The Rot^1445,51.6,59;1445,52.8,54.1;1445,51,50.9;1445,52.3,55.8;1445,52.9,57.4",[14267]="Emogg the Crusher^1432,73.1,27",[14269]="Seeker Aqualon^1433,55,56.2;1433,57.3,61.2;1433,62,71.4",[14270]="Squiddic^1433,33.6,56.3;1433,33.1,54.3;1433,33.3,52.7;1433,34.6,53.2;1433,36.7,51.1;1433,37.1,50.5;1433,38.1,51.5;1433,40.2,50.4",[14271]="Ribchaser^1433,11.1,65.3;1433,10.3,66.4;1433,9,65.5;1433,8.5,62.5;1433,9.3,61.1;1433,11.4,63;1433,14.5,61.7;1433,25.7,80.5",[14272]="Snarlflare^1433,37.4,31;1433,42.6,33.5;1433,42.9,35.1;1433,44.5,33.1;1433,39.1,33.3;1433,37.6,33.4;1433,35.1,32.7;1433,38.9,29.7",[14273]="Boulderheart^1433,83.8,66.8",[14275]="Tamra Stormpike^1424,70.7,78.1;1424,73.3,81.1;1424,72.3,82.3",[14277]="Lady Zephris^1424,64.5,79.7",[14278]="Ro'Bark^1424,65.7,60.2",[14280]="Big Samras^1424,86,39.9",[14281]="Jimmy the Bleeder^1416,58.6,69.3",[14430]="Duskstalker^1438,58.1,76.6",[14431]="Fury Shelda^1438,34.4,34.7",[14432]="Threggil^1438,52,50.5",[211965]="Carrodin^",[214456]="Dro'zem the Blasphemous^",[217836]="Needletooth^",[250936]="Den'dralass^",[255887]="Slydris^",[256028]="The Lost One^",[256410]="Reginald Holmsby^",[256492]="Fernfeather^",[257034]="Mad Marrius^",[258032]="Twilight Forgemaster^",[259385]="Rare #259385^",[259394]="Snapbeak the Quick^",[259398]="Galemender Delanea^",[259758]="Gul'gash^",[259801]="Mosh'gra^",[263141]="Scaldaron^",[271080]="Blightsculler^",[276061]="Decrepit Harvester^",[276089]="The Condemned One^",[276099]="Wrathvine^",[276105]="Stormherald Ukta^",[276109]="Snarlsnout^",[276111]="Ghostfang^",[276189]="Matriarch Bristlefur^",[276194]="Dustwind Eggtender^"}

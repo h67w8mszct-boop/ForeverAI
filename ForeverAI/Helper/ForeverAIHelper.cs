@@ -6,14 +6,15 @@
 // Reads  ForeverAI\Notes.txt, if you made one: your own gear advice, sent with every question
 // Writes ForeverAI\Answer.lua and ForeverAI_Answer1..100\Answer.lua
 // Talks  only to generativelanguage.googleapis.com and, for item data, foreverdb.net;
-//        for new versions of the addon also to github.com
+//        for new versions of ForeverAI and ForeverCrit also to github.com
 //
 // Item data: checks foreverdb.net at start and every 6 hours and replaces the files in
 // ForeverAI\Data when there are newer ones. The game reads them at its next reload.
 //
-// New versions of the addon: looked for on GitHub at start and every 6 hours, taken only
-// when signed with the author's key, and installed while the game is closed. The version
-// before is kept in %APPDATA%\ForeverAI\backup. AutoUpdate.bat turns this off and on.
+// New versions of ForeverAI, and of ForeverCrit when that is installed: looked for on GitHub
+// at start and every 6 hours, taken only when signed with the author's key, and installed
+// while the game is closed. The version before is kept in %APPDATA%\ForeverAI\backup
+// (backup-ForeverCrit). AutoUpdate.bat turns this off and on.
 //
 // When a new version is copied over this one, it restarts itself with it.
 //
@@ -528,35 +529,72 @@ public static class ForeverAIHelper
 	public static string PublicKey = "<RSAKeyValue><Modulus>1QoD92Btm7Rn+Hzl8vBs4UKn9XyvPs8AHI/lJ/1GQtBQA+wYXMmVsg5CYxtR9HwwXJAHFAEVg2fevapiuRzTdpQSVuPxidGqurrhJkaFDOOnzsW3CsfsOnnN8xRsWeVoTdL+lTOOXxRfJpNW02+WVXAPOlT7KB4Ss14axkg4O5IA8wPxGr1yDi3DKZmg1TbiddMSlQwJXw/QlV/vCBTxWvq/W/H9vWb9IoyXVjpUbhC+mtFJtJs2x5VFsIaCgrjqZWnkTj0b8oTN4nLLSH+Ect9Ui9IIld59uDs+uNWhXH99fEsknRHtEeLoOEHPpbOmsTe90sFyPwfBDbTUogkTIu6Ggct8wTeXZ7TJz1H+rKcire1oDMWc5zwFhaE9k75a5B2XQkSKNSjmzUcKwcK9XS7rt07OuXghmCIHUBbO1a0kC9VOia9YkOGSLp7nmT7gcqsD8TD7lblSngSLKIQNyyrKBSHCRGIke9doiLDlwLgMTsknb2UXbUfCEPqC0QMR</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>";
 	public static string Game = "Wow";   // processes starting with this name mean the game is open
 	public static string Private = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ForeverAI");
-	static Dictionary<string, object> fresh;
-	static Version freshVersion;
+	public static bool RestartOthers = true;   // tests: leave the real ForeverCrit helper alone
+
+	// The addons kept up to date. Info names the file on GitHub with the newest version.
+	class Addon
+	{
+		public string Name, Info, Startup;
+		public string[] Needs;
+		public Dictionary<string, object> Fresh;
+		public Version FreshVersion;
+		public Addon(string name, string info, string startup, params string[] needs) { Name = name; Info = info; Startup = startup; Needs = needs; }
+	}
+	static Addon[] Kept = {
+		new Addon("ForeverAI", "update.txt", null, "ForeverAI.toc", "Helper/ForeverAIHelper.cs"),
+		new Addon("ForeverCrit", "ForeverCrit.txt", "ForeverCritHelper.vbs", "ForeverCrit.toc"),
+	};
+
+	// Files that stay as they are when present: they belong to the player or are updated otherwise.
+	static bool Mine(Addon a, string f)
+	{
+		if (a.Name == "ForeverAI") return f == "Answer.lua" || (f.StartsWith("Data/") && f.EndsWith(".lua"));   // item data: UpdateData
+		if (a.Name == "ForeverCrit") return f == "Records.lua";
+		return false;
+	}
 
 	static bool UpdatesOff() { return VersionUrl == "" || File.Exists(Path.Combine(Private, "noupdate.txt")); }
 
-	static Version Installed()
+	// null when the addon is not installed
+	static Version Installed(Addon a)
 	{
-		Match m = Regex.Match(File.ReadAllText(Path.Combine(addons, "ForeverAI", "ForeverAI.toc")), "## Version: (\\d+\\.\\d+\\.\\d+)");
-		if (!m.Success) throw new InvalidDataException("No version in ForeverAI.toc");
+		string toc = Path.Combine(addons, a.Name, a.Name + ".toc");
+		if (!File.Exists(toc)) return null;
+		Match m = Regex.Match(File.ReadAllText(toc), "## Version: (\\d+\\.\\d+\\.\\d+)");
+		if (!m.Success) throw new InvalidDataException("No version in " + a.Name + ".toc");
 		return new Version(m.Groups[1].Value);
 	}
 
-	// update.txt: version, SHA-256 of ForeverAI.pack, signature of the two
-	public static void FindVersion()
+	// Runs every step, then reports the first problem.
+	static void Each(Action<Addon> step)
 	{
-		if (UpdatesOff()) return;
-		string[] p = Utf8.GetString(Fetch(VersionUrl + "update.txt")).Replace("\r", "").Split('\n');
-		if (p.Length < 3 || !Regex.IsMatch(p[0], "^\\d+\\.\\d+\\.\\d+$")) throw new InvalidDataException("Update: update.txt is not readable");
+		Exception first = null;
+		foreach (Addon a in Kept)
+			try { step(a); } catch (Exception e) { if (first == null) first = e; }
+		if (first != null) throw first;
+	}
+
+	public static void FindVersion() { if (!UpdatesOff()) Each(FindVersion); }
+
+	// <Info>: version, SHA-256 of <Name>.pack, signature of name, version and checksum
+	static void FindVersion(Addon a)
+	{
+		Version now = Installed(a);
+		if (now == null) return;
+		string[] p = Utf8.GetString(Fetch(VersionUrl + a.Info)).Replace("\r", "").Split('\n');
+		if (p.Length < 3 || !Regex.IsMatch(p[0], "^\\d+\\.\\d+\\.\\d+$")) throw new InvalidDataException("Update: " + a.Info + " is not readable");
 		Version v = new Version(p[0]);
-		if (v <= Installed() || v == freshVersion) return;
+		if (v <= now || v == a.FreshVersion) return;
+		string what = "Update " + a.Name + " " + p[0];
 		using (RSACryptoServiceProvider rsa = new RSACryptoServiceProvider())
 		{
 			rsa.PersistKeyInCsp = false;
 			rsa.FromXmlString(PublicKey);
-			if (!rsa.VerifyData(Utf8.GetBytes("ForeverAI\n" + p[0] + "\n" + p[1]), "SHA256", Convert.FromBase64String(p[2])))
-				throw new InvalidDataException("Update " + p[0] + ": the signature is wrong, not installed");
+			if (!rsa.VerifyData(Utf8.GetBytes(a.Name + "\n" + p[0] + "\n" + p[1]), "SHA256", Convert.FromBase64String(p[2])))
+				throw new InvalidDataException(what + ": the signature is wrong, not installed");
 		}
-		byte[] pack = Fetch(VersionUrl + "ForeverAI.pack");
-		if (Sha(pack) != p[1]) throw new InvalidDataException("Update " + p[0] + ": checksum differs, not installed");
+		byte[] pack = Fetch(VersionUrl + a.Name + ".pack");
+		if (Sha(pack) != p[1]) throw new InvalidDataException(what + ": checksum differs, not installed");
 		string json;
 		using (MemoryStream m = new MemoryStream(pack))
 		using (System.IO.Compression.GZipStream g = new System.IO.Compression.GZipStream(m, System.IO.Compression.CompressionMode.Decompress))
@@ -565,10 +603,11 @@ public static class ForeverAIHelper
 		js.MaxJsonLength = int.MaxValue;
 		Dictionary<string, object> files = (Dictionary<string, object>)js.DeserializeObject(json);
 		foreach (string f in files.Keys)
-			if (!Regex.IsMatch(f, "^\\w[\\w. -]*(/\\w[\\w. -]*)*$") || f.Contains("..")) throw new InvalidDataException("Update " + p[0] + ": bad file name " + f);
-		if (!files.ContainsKey("ForeverAI.toc") || !files.ContainsKey("Helper/ForeverAIHelper.cs")) throw new InvalidDataException("Update " + p[0] + ": incomplete");
-		fresh = files;
-		freshVersion = v;
+			if (!Regex.IsMatch(f, "^\\w[\\w. -]*(/\\w[\\w. -]*)*$") || f.Contains("..")) throw new InvalidDataException(what + ": bad file name " + f);
+		foreach (string f in a.Needs)
+			if (!files.ContainsKey(f)) throw new InvalidDataException(what + ": incomplete");
+		a.Fresh = files;
+		a.FreshVersion = v;
 	}
 
 	static bool GameOpen()
@@ -595,34 +634,53 @@ public static class ForeverAIHelper
 		if (File.Exists(target)) File.Replace(tmp, target, null); else File.Move(tmp, target);
 	}
 
-	// True when a waiting version was installed. The main loop then sees the new helper and restarts.
+	// True when a new ForeverAI was installed. The main loop then sees the new helper and restarts.
 	public static bool InstallVersion()
 	{
-		if (fresh == null || UpdatesOff() || GameOpen()) return false;
-		Dictionary<string, object> files = fresh;
-		fresh = null;
-		if (freshVersion <= Installed()) return false;   // replaced by hand meanwhile
-		string root = Path.Combine(addons, "ForeverAI"), backup = Path.Combine(Private, "backup");
+		if (UpdatesOff() || GameOpen()) return false;
+		bool self = false;
+		Each(delegate (Addon a) { if (InstallVersion(a) && a.Name == "ForeverAI") self = true; });
+		return self;
+	}
+
+	static bool InstallVersion(Addon a)
+	{
+		if (a.Fresh == null) return false;
+		Dictionary<string, object> files = a.Fresh;
+		a.Fresh = null;
+		Version now = Installed(a);
+		if (now == null || a.FreshVersion <= now) return false;   // removed or replaced by hand meanwhile
+		string root = Path.Combine(addons, a.Name), backup = Path.Combine(Private, a.Name == "ForeverAI" ? "backup" : "backup-" + a.Name);
 		if (Directory.Exists(backup)) Directory.Delete(backup, true);
 		CopyAll(root, backup, false);
 		try
 		{
-			// The helper itself comes last, so that it restarts with everything in place.
+			// The helper comes last, so that it restarts with everything in place.
 			for (int pass = 0; pass < 2; pass++)
 				foreach (KeyValuePair<string, object> f in files)
 				{
 					if (f.Key.StartsWith("Helper/") != (pass == 1)) continue;
 					string target = Path.Combine(root, f.Key.Replace('/', '\\'));
-					// Item data here may be newer; UpdateData looks after it. Answers stay.
-					if (File.Exists(target) && (f.Key == "Answer.lua" || (f.Key.StartsWith("Data/") && f.Key.EndsWith(".lua")))) continue;
+					if (File.Exists(target) && Mine(a, f.Key)) continue;
 					Put(target, Convert.FromBase64String((string)f.Value));
 				}
 		}
 		catch
 		{
-			freshVersion = null;   // looked for again at the next check
+			a.FreshVersion = null;   // looked for again at the next check
 			CopyAll(backup, root, true);   // a locked file was not replaced either
 			throw;
+		}
+		// Another addon's helper: started again the way its Install.bat does it, if it was set up.
+		string install = Path.Combine(root, "Helper", "install.ps1");
+		if (a.Startup != null && RestartOthers && File.Exists(install)
+			&& File.Exists(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Startup), a.Startup)))
+		{
+			System.Diagnostics.ProcessStartInfo i = new System.Diagnostics.ProcessStartInfo("powershell.exe",
+				"-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File \"" + install + "\"");
+			i.UseShellExecute = false;
+			i.CreateNoWindow = true;
+			System.Diagnostics.Process.Start(i).Dispose();
 		}
 		return true;
 	}

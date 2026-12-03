@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: ForeverAI
 ## Notes: Ask Google Gemini about your character, gear and upgrades. Data from ForeverDB.net (https://foreverdb.net)
-## Version: 2.3.0
+## Version: 2.4.0
 ## Group: ForeverAI
 ## OptionalDeps: GearQuestForever
 ## SavedVariables: ForeverAIDB

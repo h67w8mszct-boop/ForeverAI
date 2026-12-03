@@ -1,4 +1,4 @@
-ForeverAI 2.3.0 for World of Warcraft: Forever
+ForeverAI 2.4.0 for World of Warcraft: Forever
 =============================================
 Ask Google Gemini about your gear in a small in-game window.
 
@@ -37,14 +37,16 @@ that also starts with Windows. It
 - sends your question, gear, stats, talents, quest log, bank
   gear, professions, gold and reputation to Google, not your character's name
 - downloads item data from foreverdb.net
-- looks for new versions of this addon on GitHub and installs them (see UPDATE)
+- looks for new versions of this addon, and of ForeverCrit if you have it,
+  on GitHub and installs them (see UPDATE)
 The key is stored encrypted for your Windows user, outside this folder.
 On Gemini's free tier Google may use what you send to improve its products.
 The helper never touches the game program. Nobody can promise zero ban risk.
 
 UPDATE
 Automatic: the helper looks for a new version at start and every 6 hours and
-installs it while the game is closed. Only versions signed by the author are taken.
+installs it while the game is closed. ForeverCrit, if installed, is kept up to
+date the same way; its records stay. Only versions signed by the author are taken.
 Turn this off and on with AutoUpdate.bat. The version before is kept in
 %APPDATA%\ForeverAI\backup.
 By hand: close the game, replace the ForeverAI folder, start the game. The helper notices

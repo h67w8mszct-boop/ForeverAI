@@ -1,0 +1,66 @@
+ForeverCrit - how to install
+============================
+
+ForeverCrit remembers your biggest normal hit and your biggest crit for every
+ability and for your white hits (auto attacks), in World of Warcraft: Forever.
+
+
+INSTALL (once, about one minute)
+
+1. Close the game.
+
+2. Put the whole "ForeverCrit" folder into your addons folder:
+
+       World of Warcraft\_forever_\Interface\AddOns
+
+   When it is right, this file is at
+       ...\Interface\AddOns\ForeverCrit\HOW TO INSTALL.txt
+   (not ForeverCrit\ForeverCrit\...).
+
+3. Open the ForeverCrit folder and double-click "Install.bat".
+   If Windows asks whether to run it, choose Run / More info > Run anyway.
+   A black window says "ForeverCrit is installed." Press a key to close it.
+
+4. Start the game. That is all. Nothing else has to be installed, and from
+   now on everything starts by itself when you turn the PC on.
+
+
+USE IN THE GAME
+
+- Type /fcrit (or click the minimap button) to open the list.
+- Some records appear by themselves right after a fight.
+- Click "Update" in the list to bring in every hit. It reloads the interface,
+  which takes a few seconds.
+- Shift-click a row to remove that ability's records.
+- /fcrit reset clears everything for this character.
+- A shortcut "ForeverCrit Records" on your desktop opens a page that shows the
+  records live while you play, without any reload.
+
+
+WHY THERE IS AN Install.bat
+
+The game hides hit numbers from addons during a fight, but it writes every
+hit into its combat log file. A small helper in the "Helper" folder reads
+that file and passes the records to the addon. An addon cannot start a
+program, so Install.bat tells Windows to start the helper when the PC boots.
+
+The helper only reads the game's log files and writes files inside this
+folder. It never touches the game itself, sends no keys or clicks and uses no
+internet. The addon switches combat logging on by itself; the helper deletes
+log files it has finished reading, so they do not fill the disk.
+
+
+REMOVE
+
+Double-click "Uninstall.bat", then delete the ForeverCrit folder.
+
+If you move the game to another folder, double-click Install.bat again.
+
+
+IF SOMETHING DOES NOT WORK
+
+- No records after "Update": restart the game once (it only notices new addon
+  files at a full start), and check that ForeverCrit is ticked in the AddOns
+  list on the character screen.
+- Install.bat says the folder is in the wrong place: see step 2.
+- Still nothing: look at Helper\helper-errors.txt, if it exists.
