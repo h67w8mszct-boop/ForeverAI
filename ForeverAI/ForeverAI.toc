@@ -1,0 +1,39 @@
+## Interface: 16001
+## Title: ForeverAI
+## Notes: Ask Google Gemini about your character, gear and upgrades. Data from ForeverDB.net (https://foreverdb.net)
+## Version: 2.3.0
+## Group: ForeverAI
+## OptionalDeps: GearQuestForever
+## SavedVariables: ForeverAIDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Data\Gear.lua
+Data\GearFinder.lua
+Data\GearSources.lua
+Data\GearSets.lua
+Data\GearSetBonus.lua
+Data\QuestForever.lua
+Data\QuestClassic.lua
+Data\QuestGuide.lua
+Data\Dungeons.lua
+Data\Enhance.lua
+Data\Talents.lua
+Data\Rotations.lua
+Data\Coach.lua
+Data\Consumables.lua
+Data\Loot.lua
+Data\Raids.lua
+Data\Recipes.lua
+
+Answer.lua
+Character.lua
+Effects.lua
+Compare.lua
+Quests.lua
+Extras.lua
+Window.lua
+Core.lua
